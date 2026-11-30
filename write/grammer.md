@@ -49,6 +49,7 @@
   - ✗ `both **social** and individual will benefit`(一篇 2 次)→ ✓ `both **society and individuals**`(social 是形容词,名词「社会」= society)
   - ✗ `**self-driver** cars` → ✓ `**self-driving** cars`(「自动驾驶的」用 -ing 形容词,同 driverless cars)
   - ✗ `**more safer**` → ✓ `**safer**`(**双重比较级**:safer 已经是比较级,不能再加 more)
+- **4549-1:** ✗ `**read** materials` → ✓ `**reading** materials`(动词作定语要用动名词 reading,同类:swimming pool、waiting room、shopping list)。
 
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
@@ -99,6 +100,7 @@
 | once the message **was send** out | once a message **is sent** out |
 | cannot be **ignore** / could be **harm** | cannot be **ignored** / could be **harmed** |
 | dangerous behaviour would greatly **reduce** | dangerous behaviour will **be greatly reduced** |
+| e-books can be **download and save** | e-books can be **downloaded and saved** |
 
 副词放在 be 前面或后面都对;放在情态动词和 be 之间(should **simply** be accepted)更常见。
 
@@ -121,7 +123,9 @@
 
 **4547-1:** 「行为被减少」也要用被动:✗ `dangerous behaviour would greatly **reduce**` → ✓ `… will **be greatly reduced**`。看到「被、受到、得到」先想 be + 过去分词。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1
+**并列被动:两个动词都要变过去分词(4549-1):** ✗ `e-books can be **download and save**` → ✓ `e-books can be **downloaded and saved**`。be 动词管两个并列动词时,两个都用过去分词,不能一个 -ed 一个原形。
+
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1
 
 ## 4. make 的三种用法
 
@@ -163,7 +167,7 @@
 | by + 交通 / 通讯方式(不加冠词) | 乘…、用… | by bus、by email、by phone |
 | through / via + 名词 | 通过某个渠道 | continued studying **through** online courses(✗ by online courses) |
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1
 
 ## 6. 情态动词和 to 后面用原形
 
@@ -189,8 +193,10 @@
 | I suggest that parents limit …, adults take …, and **checking** … | I suggest that parents **should** limit …, adults **should take** …, and everyone **should check** … | suggest that + 主语 + (should)原形;**并列从句结构要对称** | 4546-1 |
 | allowing people **do** whatever they want | allowing people **to do** whatever they want | **allow sb to do sth**(连续两篇错,必须背熟) | 4547-1 |
 | I **have consider** | I **have considered** / Another point **is that** | 现在完成时 have + **过去分词** | 4547-1 |
+| allowing people **access** these materials | allowing people **to access** these materials | **allow sb to do 第 3 次错(4546、4547、4549)** | 4549-1 |
+| have **product** many book and **upload** onto … | have **produced** many books and **uploaded them** onto … | 完成时两个并列动词都用过去分词;upload 加宾语 them | 4549-1 |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
 
 ## 7. 动词作主语用 doing
 
@@ -239,6 +245,9 @@
 | share their lives **of** each other | share their lives **with** each other | 4546-1 |
 | lead **to** an inactive lifestyle | **lead an** inactive lifestyle | 4546-1 |
 | heard about **until** one or two days later | heard about **events** one or two days later | 4546-1 |
+| **search** information | **search for** information | 4549-1 |
+| do the same things **with** computer / save **in** devices | do the same things **on** their computers / save **on** devices | 4549-1 |
+| libraries **afford** a quiet place | libraries **provide** a quiet place | 4549-1 |
 
 - invest money **in** sth;link A **to** B;spend time / money **on** sth。
 - **harm、affect、damage 后面直接接宾语,不加 to。**
@@ -251,8 +260,11 @@
 - **固定搭配整体记(3947-1):at risk(不加 s)、in the same position(介词用 in)、arrive in + 大地方、learn from sth。**
 - **及物动词直接加宾语,不加介词(4546-1):attend university / attend a meeting**;**share sth with sb**;**lead a … life**(过着……的生活,零介词);hear about sth(about 后必须有宾语)。
 - **compared with 用对了要保持(4547-1):** ✅ `Compared with human drivers, self-driving cars will …`——后面的比较对象用复数 drivers。
+- **search 是不及物动词(4549-1):** 「查找 / 搜寻」= search **for** sth,不能直接 search information。同组:look **for**、ask **for**。
+- **在电子设备 / 电脑 / 手机上,介词用 on(4549-1):** on computers、on devices、on the phone;with 表示「用某种工具」时可以,但讲屏幕上的操作都用 on。
+- **provide 和 afford 分工(4549-1):** **provide = 提供**(provide sth / provide sb with sth);**afford = 负担得起**(can afford to do / can afford sth)。「图书馆提供场所」只能用 provide。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
 
 ## 9. 大作文的时态
 
@@ -283,7 +295,7 @@
 
 **if 真实条件句:从句一般现在时,主句 will / may + 原形(4546-1):** ✗ `If they **spending** too much time …, they may …` → ✓ `If they **spend** too much time …, they may …`。if 从句里不能直接用 doing。
 
-出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1
+出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
 
 ## 10. 主谓一致
 
@@ -300,8 +312,9 @@
 - **what 引导的名词性从句用单数动词(4546-1):** ✗ `find out what **are** happening` → ✓ `find out what **is** happening`。what = the thing that,视为单数。
 - **不可数名词作主语,动词用单数(4546-1):** ✗ `fake news **spread** quickly` → ✓ `fake news **spreads** quickly`。同类:information **is**、technology **has**、equipment **is**、advice **is**。
 - **4547-1 又错 3 处,都是第三人称单数:** ✗ `**Someone argue**` → ✓ `Some people **argue**`(或 Someone **argues**);✗ `As the technology **become**`(本篇 2 处)→ ✓ `As the technology **becomes**`。**be likely to 结构里 be 动词也不能省:** ✗ `accidents likely fall` → ✓ `the number of accidents **is likely to fall**`。
+- **动名词作主语 + doing 不能当谓语(4549-1,一篇 2 处):** ✗ `building them **waste** money`、`building libraries **wasting** money` → ✓ `building them **wastes** money`。doing 作主语视为单数,且句子必须有真正的限定动词,wasting 单独不能作谓语。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -330,6 +343,8 @@
 | 自动推送即时消息 | send automatimly instant messages | **automatically send** instant messages | 4546-1 |
 | 随着技术越来越成熟 | A the technology become more mature | **As** the technology **becomes** more mature | 4547-1 |
 | 社会和个人都会受益 | both social and individual will benefit | both **society and individuals** will benefit | 4547-1 |
+| 用电脑做同样的事 | do the same things with computer | do the same things **on their computers** | 4549-1 |
+| 无论何时何地 | whatever and whenever they want | **whenever and wherever** they want | 4549-1 |
 
 **「某人很难 / 很容易做某事」(401-1):** 不能用人做主语。
 
@@ -359,7 +374,9 @@
 
 **双边讨论开头模板(3947-1):** 「本文将先分析……然后提出看法」= **This essay will first analyse both views and then give my own opinion**。essay 是单数,用现在时也要 analyses;开头说「将要做」用 will analyse 最稳。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1
+**中译英不能漏句(4549-1):** 4549 漏掉了中文「我们也经常看到不同年龄的人去图书馆读书放松」整句。**翻完逐句对照中文打勾**;这句的英文模板:**It is common to see sb doing sth**(It is also common to see people of all ages going to libraries to read and relax)。
+
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
 
 ## 12. 关系代词不能省
 
@@ -368,12 +385,14 @@
 | people have right to access | people **who** have access |
 | …, which is unimaged a generation ago(前面有 4 样东西) | …, **all of which** were unimaginable a generation ago |
 | some problems with this technology need to be solved(4547-1) | some problems with this technology **that** need to be solved |
+| Students, whether primary student, or university, **who** can consult books …(4549-1) | Students, whether **they are** schoolchildren or university students, can consult books … |
 
 - 作主语的 who 不能省。
 - 指前面多样东西,用 **all of which** + 复数动词。
 - **一个名词后面紧跟第二个谓语动词时,中间要加 that / which(4547-1):** ✗ `problems with this technology need to be solved`(读起来像 technology need)→ ✓ `problems with this technology **that** need to be solved`。
+- **whether 引导让步状语从句,从句必须完整(4549-1):** whether **they are** A or B,后面直接接主句谓语;在主语和谓语之间乱插 who 会让主句没有动词。
 
-出处:11847-1、4547-1
+出处:11847-1、4547-1、4549-1
 
 ## 13. 「随着」用 As
 
@@ -454,6 +473,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | **lower** road accidents(2 处) | **fewer** accidents | **可数名词「更少」用 fewer**;lower 修饰价格、水平、比率(lower prices、lower risk) | 4547-1 |
 | for **the** important meeting | for **an** important meeting | 元音开头用 an | 4547-1 |
 | as **technology** become | as **the** technology **becomes** | 特指这项技术加 the;单数动词加 s | 4547-1 |
+| **read** materials / academic **essay** | **reading** materials / academic **papers** | 动名词作定语;essay 是作文,论文 = paper | 4549-1 |
+| computer / library / e-book / book(泛指) | **computers / libraries / e-books / books** | 泛指一类事物用复数(本篇 5 处) | 4549-1 |
+| sides of argument | sides of **the** argument | 特指这场争论加 the | 4549-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -463,9 +485,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处,连续七篇重犯,是当前第一大问题。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处,连续八篇重犯,是当前第一大问题。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
 
 ## 16. 所有格 's
 
@@ -509,8 +531,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **逗号后面的单词不要大写,句号后面必须大写(3947-1):** ✗ `Secondly, Once` → ✓ `Secondly, once`;✗ `them. while` → ✓ `them. While`。
 - **标点后漏空格(4546-1 又错 5 处):** ✗ `news.Personally`、`In the past,the`、`time.By`、`news,they`、`quickly,and` → ✓ 标点后空一格。这个错误 8 篇里出现了 8 次,写完专门扫一遍所有句号和逗号。
 - **标点后漏空格(4547-1 又错 4 处)+ 逗号后大写:** ✗ `themselves.They`、`fall.Compared`、`solved.Now`、`happen.Thus` → ✓ 句号后空一格;✗ `For instance, If` → ✓ `For instance, if`(逗号后小写)。
+- **标点后漏空格(4549-1 又错 6 处)+ 句首大写:** ✗ `work.In addition`、`free,so`、`money.Publisers`、`reasonable.On` → ✓ 标点后空一格;✗ `**student**, whether`(句首)→ ✓ `**Students**, whether`;冒号后的从句首字母小写(even though)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
 
 ## 18. 表示结果、目的、原因的连接词
 
