@@ -50,6 +50,9 @@
   - ✗ `**self-driver** cars` → ✓ `**self-driving** cars`(「自动驾驶的」用 -ing 形容词,同 driverless cars)
   - ✗ `**more safer**` → ✓ `**safer**`(**双重比较级**:safer 已经是比较级,不能再加 more)
 - **4549-1:** ✗ `**read** materials` → ✓ `**reading** materials`(动词作定语要用动名词 reading,同类:swimming pool、waiting room、shopping list)。
+- **4550-1 又错 2 处:**
+  - ✗ `**choicing** mainly depends`(生造词)→ ✓ `**the choice** mainly depends`(choice 是名词,英语没有 choicing;和 presentate 同属「自己造动词」)
+  - ✗ `**olderly** people` → ✓ `**older / elderly** people`(elderly 本身就是形容词,没有 olderly)
 
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
@@ -195,8 +198,12 @@
 | I **have consider** | I **have considered** / Another point **is that** | 现在完成时 have + **过去分词** | 4547-1 |
 | allowing people **access** these materials | allowing people **to access** these materials | **allow sb to do 第 3 次错(4546、4547、4549)** | 4549-1 |
 | have **product** many book and **upload** onto … | have **produced** many books and **uploaded them** onto … | 完成时两个并列动词都用过去分词;upload 加宾语 them | 4549-1 |
+| allow them **see** the world | allow them **to see** the world | **allow sb to do 第 4 次错(4546–4550 连错四篇)** | 4550-1 |
+| are likely **feel** | are likely **to feel** | be likely to do(3946 后重犯) | 4550-1 |
+| have **make** it easy | have **made** it easy | 现在完成时 have + 过去分词(make → made) | 4550-1 |
+| can **chose** | can **choose** | chose 是 choose 的过去式;情态动词后用原形 | 4550-1 |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
 
 ## 7. 动词作主语用 doing
 
@@ -248,6 +255,9 @@
 | **search** information | **search for** information | 4549-1 |
 | do the same things **with** computer / save **in** devices | do the same things **on** their computers / save **on** devices | 4549-1 |
 | libraries **afford** a quiet place | libraries **provide** a quiet place | 4549-1 |
+| meet their needs **that learning** | meet their **need to learn** | need 后接不定式 to do,不接 that doing | 4550-1 |
+| see the world **at** home | see the world **from** home | 「在家就能做到」= do sth from home | 4550-1 |
+| be absorbed **to** live there | become absorbed **in** local life | **be/become absorbed in sth** 介词固定用 in | 4550-1 |
 
 - invest money **in** sth;link A **to** B;spend time / money **on** sth。
 - **harm、affect、damage 后面直接接宾语,不加 to。**
@@ -263,15 +273,17 @@
 - **search 是不及物动词(4549-1):** 「查找 / 搜寻」= search **for** sth,不能直接 search information。同组:look **for**、ask **for**。
 - **在电子设备 / 电脑 / 手机上,介词用 on(4549-1):** on computers、on devices、on the phone;with 表示「用某种工具」时可以,但讲屏幕上的操作都用 on。
 - **provide 和 afford 分工(4549-1):** **provide = 提供**(provide sth / provide sb with sth);**afford = 负担得起**(can afford to do / can afford sth)。「图书馆提供场所」只能用 provide。
+- **need 的搭配(4550-1):** 「做某事的需求」= the need **to do** sth:meet their need **to learn**;类似 the ability to do、the chance to do,都用不定式。
+- **be / become absorbed in(4550-1):** 「沉浸于……」介词固定用 **in**:become absorbed in local life;同类:be interested in、be involved in。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
 
 ## 9. 大作文的时态
 
 | 用在哪里 | 时态 | 例子 |
 | --- | --- | --- |
 | 讨论现状 | 一般现在时 | many people **are** left behind;elderly people **are** put off(✗ were) |
-| 到现在为止的变化 | 现在完成时 | technology **has transformed** our lives |
+| 到现在为止的变化 | 现在完成时 | technology **has transformed** our lives;advances **have made** it easier(✗ have make,4550-1) |
 | 过去的例子 | 一般过去时 | during the pandemic, students **continued** … and employees **kept** …(✓ 你用对了) |
 | 有过去时间 | 一般过去时 | all of which **were** unimaginable a generation ago(✗ is) |
 | 讲普遍情况 | 一般现在时 | Big companies usually **have** branches around the world(✗ built) |
@@ -295,7 +307,7 @@
 
 **if 真实条件句:从句一般现在时,主句 will / may + 原形(4546-1):** ✗ `If they **spending** too much time …, they may …` → ✓ `If they **spend** too much time …, they may …`。if 从句里不能直接用 doing。
 
-出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
+出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
 
 ## 10. 主谓一致
 
@@ -313,8 +325,9 @@
 - **不可数名词作主语,动词用单数(4546-1):** ✗ `fake news **spread** quickly` → ✓ `fake news **spreads** quickly`。同类:information **is**、technology **has**、equipment **is**、advice **is**。
 - **4547-1 又错 3 处,都是第三人称单数:** ✗ `**Someone argue**` → ✓ `Some people **argue**`(或 Someone **argues**);✗ `As the technology **become**`(本篇 2 处)→ ✓ `As the technology **becomes**`。**be likely to 结构里 be 动词也不能省:** ✗ `accidents likely fall` → ✓ `the number of accidents **is likely to fall**`。
 - **动名词作主语 + doing 不能当谓语(4549-1,一篇 2 处):** ✗ `building them **waste** money`、`building libraries **wasting** money` → ✓ `building them **wastes** money`。doing 作主语视为单数,且句子必须有真正的限定动词,wasting 单独不能作谓语。
+- **it 作形式主语也是单数(4550-1):** ✗ `it **depend** on how much time people have` → ✓ `it **depends** on …`。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -345,6 +358,8 @@
 | 社会和个人都会受益 | both social and individual will benefit | both **society and individuals** will benefit | 4547-1 |
 | 用电脑做同样的事 | do the same things with computer | do the same things **on their computers** | 4549-1 |
 | 无论何时何地 | whatever and whenever they want | **whenever and wherever** they want | 4549-1 |
+| 不管技术多么神奇 | no matter how technology wonderful are | **no matter how wonderful the technology is** | 4550-1 |
+| 选择主要取决于时间 | choicing mainly depends on time | **the choice** mainly depends on time | 4550-1 |
 
 **「某人很难 / 很容易做某事」(401-1):** 不能用人做主语。
 
@@ -376,7 +391,11 @@
 
 **中译英不能漏句(4549-1):** 4549 漏掉了中文「我们也经常看到不同年龄的人去图书馆读书放松」整句。**翻完逐句对照中文打勾**;这句的英文模板:**It is common to see sb doing sth**(It is also common to see people of all ages going to libraries to read and relax)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
+**no matter how 的语序(4550-1):** 公式 = **no matter how + 形容词 / 副词 + 主语 + 谓语**:✗ `no matter how **technology wonderful are**` → ✓ `no matter how **wonderful the technology is**`。同义替换 = However wonderful the technology is(注意 however 这里是连词,后面同样倒装形容词)。
+
+**定语从句必须有完整谓语(4550-1):** ✗ `young people **who learning** technology` → ✓ `young people **who are good with** technology`。who 后面不能直接放 doing,要有 be 动词或实义动词。
+
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
 
 ## 12. 关系代词不能省
 
@@ -476,6 +495,8 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | **read** materials / academic **essay** | **reading** materials / academic **papers** | 动名词作定语;essay 是作文,论文 = paper | 4549-1 |
 | computer / library / e-book / book(泛指) | **computers / libraries / e-books / books** | 泛指一类事物用复数(本篇 5 处) | 4549-1 |
 | sides of argument | sides of **the** argument | 特指这场争论加 the | 4549-1 |
+| other **part** / travel **vlog** / week-long **holiday** | other **parts** / travel **vlogs** / week-long **holidays** | 泛指用复数(本篇 3 处) | 4550-1 |
+| TV and internet | TV and **the** internet | **the internet 第 4 次漏 the** | 4550-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -485,9 +506,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处,连续八篇重犯,是当前第一大问题。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处,连续九篇重犯,是当前第一大问题。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
 
 ## 16. 所有格 's
 
@@ -532,8 +553,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点后漏空格(4546-1 又错 5 处):** ✗ `news.Personally`、`In the past,the`、`time.By`、`news,they`、`quickly,and` → ✓ 标点后空一格。这个错误 8 篇里出现了 8 次,写完专门扫一遍所有句号和逗号。
 - **标点后漏空格(4547-1 又错 4 处)+ 逗号后大写:** ✗ `themselves.They`、`fall.Compared`、`solved.Now`、`happen.Thus` → ✓ 句号后空一格;✗ `For instance, If` → ✓ `For instance, if`(逗号后小写)。
 - **标点后漏空格(4549-1 又错 6 处)+ 句首大写:** ✗ `work.In addition`、`free,so`、`money.Publisers`、`reasonable.On` → ✓ 标点后空一格;✗ `**student**, whether`(句首)→ ✓ `**Students**, whether`;冒号后的从句首字母小写(even though)。
+- **两个完整句子不能用逗号粘(4550-1 一篇 2 处):** ✗ `… time people have**,**For people …`、`… work or study**,**It is not realistic …` → ✓ 句号断开、For 大写;逗号后用小写 it。另:experience**.**Travelers、journey**.**Similarly 句号后漏空格 2 处。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
 
 ## 18. 表示结果、目的、原因的连接词
 
@@ -551,8 +573,11 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **so that 后面必须是完整句子,不能接 doing(409-1):** ✗ `attract tourists so that boosting local economy` → ✓ `attract tourists, **which boosts** the local economy`。**连续三篇在 so / so that 上出错。**
 - **讲原因用 This is because,讲结果才用 That is why(409-1):** ✗ `**That is why** people can't get rich experience`(后面是原因)→ ✓ `**This is because** people cannot get the same rich experience`。
 - **so that 第 4 次错(3947-1):** ✗ `see humans as a resource **so that attract** Earth` → ✓ `… as a resource, **and then attack** the Earth`。so that 后面必须是「主语 + 动词」的完整句子;两个动作顺承用 and then。另外注意 **attract = 吸引,attack = 攻击**,别混。
+- **because 和 because of 的分工(4550-1):**
+  - **because + 完整句子**(主语 + 动词):I stayed at home **because** it was raining。
+  - **because of + 名词 / 名词短语**:✗ `**because** there are unique tastes, touches and smells` → ✓ `**because of** the unique tastes, touches and smells of each trip`。后面没有谓语动词,只能用 because of。
 
-出处:401-1、407-1、409-1、3947-1
+出处:401-1、407-1、409-1、3947-1、4550-1
 
 ## 19. 并列结构:neither … nor … 和 not only … but also …
 
@@ -599,4 +624,14 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - such as 列举的几个动作,**形式必须统一**:前面三个都是 -ing,最后一个也要 -ing(run → running)。
 - 同类规则:并列的名词单复数一致、并列的介词短语介词不省(见 not only … but also)。
 
-出处:407-1、409-1、3946-1、4546-1、4547-1
+### choose / chose / chosen 三形要分清(4550-1)
+
+| 形式 | 发音 | 用法 | 例句 |
+| --- | --- | --- | --- |
+| choose | /tʃuːz/ | 现在时 / 情态动词后原形 | people can **choose** the way(✗ can chose) |
+| chose | /tʃəʊz/ | 过去式 | yesterday I **chose** to stay home |
+| chosen | /ˈtʃəʊzn/ | 过去分词 | the **chosen** method;have **chosen** |
+
+- 同类易混三形:speak-spoke-spoken、break-broke-broken、take-took-taken。
+
+出处:407-1、409-1、3946-1、4546-1、4547-1、4550-1
