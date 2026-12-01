@@ -53,6 +53,9 @@
 - **4550-1 又错 2 处:**
   - ✗ `**choicing** mainly depends`(生造词)→ ✓ `**the choice** mainly depends`(choice 是名词,英语没有 choicing;和 presentate 同属「自己造动词」)
   - ✗ `**olderly** people` → ✓ `**older / elderly** people`(elderly 本身就是形容词,没有 olderly)
+- **4569-1 又错 2 处:**
+  - ✗ `**more easier**` → ✓ `**easier**`(**双重比较级**,easier 已是比较级,前面不能再加 more;同 4547 的 more safer)
+  - ✗ less convenient **that** → ✓ less convenient **than**(比较级用 **than**,不是 that;that 是连接词,用来引导从句,不表「比」)
 
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
@@ -74,7 +77,7 @@
 | driving(驾驶,动名词) | self-driving(自动驾驶的) |
 | effect(名) | affect(动) |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -104,6 +107,7 @@
 | cannot be **ignore** / could be **harm** | cannot be **ignored** / could be **harmed** |
 | dangerous behaviour would greatly **reduce** | dangerous behaviour will **be greatly reduced** |
 | e-books can be **download and save** | e-books can be **downloaded and saved** |
+| online information **update** frequently | information online **is updated** frequently |
 
 副词放在 be 前面或后面都对;放在情态动词和 be 之间(should **simply** be accepted)更常见。
 
@@ -128,7 +132,9 @@
 
 **并列被动:两个动词都要变过去分词(4549-1):** ✗ `e-books can be **download and save**` → ✓ `e-books can be **downloaded and saved**`。be 动词管两个并列动词时,两个都用过去分词,不能一个 -ed 一个原形。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1
+**4569-1 被动又错:** ✗ `online information **update** frequently` → ✓ `information online **is updated** frequently`。信息是「被更新」的,用被动 be + 过去分词;另外「网上的信息」= information online,online 要后置(同 knowledge and information online)。
+
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1
 
 ## 4. make 的三种用法
 
@@ -152,12 +158,14 @@
 | is harmful to **develop** children's social ability | is harmful to **the development of** children's social skills | 407-1 |
 | a way **boosting** economy growth | a way **of promoting** economic growth | 409-1 |
 | are used to **use** robots | **get used to robots doing** chores / get used to **using** robots | 3946-1 |
+| not used to **use** electronic devices | not used to **using** electronic devices | 4569-1 |
 | helpful **to create** | helpful **in creating** | 3946-1 |
 | the benefit **of people use** social media | the benefit **of using** social media | 4546-1 |
 
 - by doing = 通过……的方式。
 - **介词后面并列几个动作,每一个都要 -ing**(382-1 中间的 widening 对了,前后两个错了)。
-- **to 不一定是不定式符号,也可能是介词**:look forward to doing、**be / get used to doing**(3946-1)、harmful to sth(407-1),后面接名词或 doing。
+- **to 不一定是不定式符号,也可能是介词**:look forward to doing、**be / get used to doing**(3946-1、4569-1)、harmful to sth(407-1),后面接名词或 doing。
+- **be used to doing 对比 used to do(4569-1):** ✗ `not used to **use**` → ✓ `not used to **using**`。① **used to do** = 过去常常做(现在不做了):I **used to read** paper novels。② **be / get used to doing** = 习惯于做:be **used to reading** on screen。两个 to 不一样——前者是不定式,后者是介词。
 - **「做某事的方式」= a way of doing / a way to do**(409-1),不能直接 a way doing。
 - **be helpful in doing sth**(3946-1),介词用 in,不用 to。
 - **of / by / without 等介词后面遇到动词,一律加 -ing**(4546-1:of using)。
@@ -170,7 +178,7 @@
 | by + 交通 / 通讯方式(不加冠词) | 乘…、用… | by bus、by email、by phone |
 | through / via + 名词 | 通过某个渠道 | continued studying **through** online courses(✗ by online courses) |
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4569-1
 
 ## 6. 情态动词和 to 后面用原形
 
@@ -264,7 +272,7 @@
 - **break into 后面必须有宾语**(break into **it** / **the system**)。
 - **occur、happen 是不及物动词,后面不能接宾语。** 中文「会出现问题」,英文要让「问题」做主语:✓ `Problems might occur.` ✗ `It might occur problems.`
 - **「对……有影响」= have an effect on;「对某人有吸引力」= attractive to sb。**
-- **disagree / agree 都是不及物动词,必须加 with**(409-1 漏 2 次、4547-1 又漏 2 次):disagree **with** sth / sb;agree **with** this view。
+- **disagree / agree 都是不及物动词,必须加 with**(409-1 漏 2 次、4547-1 又漏 2 次、4569-1 再漏 2 次):disagree **with** sth / sb;agree **with** this view / **with** this idea。
 - **「扮演……的角色」= play the role of sb**;who 只能指人,不能指 role。
 - **argue with + 人,argue about + 事**(3946-1);**take charge of + 宾语**(3946-1);「承担成本 / 损失」= **bear** the cost / loss。
 - **固定搭配整体记(3947-1):at risk(不加 s)、in the same position(介词用 in)、arrive in + 大地方、learn from sth。**
@@ -276,7 +284,7 @@
 - **need 的搭配(4550-1):** 「做某事的需求」= the need **to do** sth:meet their need **to learn**;类似 the ability to do、the chance to do,都用不定式。
 - **be / become absorbed in(4550-1):** 「沉浸于……」介词固定用 **in**:become absorbed in local life;同类:be interested in、be involved in。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
 
 ## 9. 大作文的时态
 
@@ -395,7 +403,9 @@
 
 **定语从句必须有完整谓语(4550-1):** ✗ `young people **who learning** technology` → ✓ `young people **who are good with** technology`。who 后面不能直接放 doing,要有 be 动词或实义动词。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
+**中文「其中一些内容」「读纸质小说」的语序(4569-1):** ✗ `some content of them` → ✓ `**some of their content**`(some of 放前面,用 their 不用 of them);✗ `reading **paper novels**` → ✓ `reading **novels on paper**`(on paper 后置,同类 information online、knowledge online)。
+
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
 
 ## 12. 关系代词不能省
 
@@ -422,7 +432,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **4547-1 重犯:** ✗ `**A the** technology behind driverless cars **become** more mature` → ✓ `**As** the technology behind driverless cars **becomes** more mature`。三个问题叠在一起:① 「随着」要用 As 不是 A;② As 后面是完整句子;③ 单数主语 technology,动词 becomes 加 s。
 
-出处:11847-1、4547-1
+**4569-1:** ✗ `**as** the online information widely **spread**` → ✓ `**now that** information **is widely available** on the internet`。「随着……普及」用 now that 更自然;information 是「被提供」的,用被动 is widely available,spread 在这里不搭配。
+
+出处:11847-1、4547-1、4569-1
 
 ## 14. 两个句子不能只用逗号连接
 
@@ -497,6 +509,8 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | sides of argument | sides of **the** argument | 特指这场争论加 the | 4549-1 |
 | other **part** / travel **vlog** / week-long **holiday** | other **parts** / travel **vlogs** / week-long **holidays** | 泛指用复数(本篇 3 处) | 4550-1 |
 | TV and internet | TV and **the** internet | **the internet 第 4 次漏 the** | 4550-1 |
+| **a** increase number / **larger** online database / **daily** paper | **an** increasing number / **a** much larger online database / **a** daily newspaper | 元音开头用 an;单数可数加 a;比较级前加 much | 4569-1 |
+| at least previous day / on **eye** | at least **the** previous day / on **the eyes** | 特指加 the;eye 用复数 + the | 4569-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -506,9 +520,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处,连续九篇重犯,是当前第一大问题。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处,连续十篇重犯,是当前第一大问题。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
 
 ## 16. 所有格 's
 
@@ -548,14 +562,15 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点后漏空格(409-1 又错 6 处):** ✗ `necessary,because`、`screen.Standing`、`headsets,so`、`museum,go` → ✓ 标点后空一格;也不要留两个空格。
 - **because 引导的从句不能单独成句(409-1):** ✗ `I disagree the point. because visiting …` → ✓ `I disagree with this view, because visiting …`。
 - **专有名词每个实词首字母大写(409-1):** ✗ `Palace museum` → ✓ `**the Palace Museum**`。
-- **正式作文不用缩写(409-1、3946-1、3947-1 连续三篇):** ✗ can't、won't、don't、couldn't、should't → ✓ **cannot、will not、do not、could not、should not**。
+- **正式作文不用缩写(409-1、3946-1、3947-1、4549-1、4569-1):** ✗ can't、won't、don't、couldn't、should't → ✓ **cannot、will not、do not、could not、should not**。
 - **逗号后面的单词不要大写,句号后面必须大写(3947-1):** ✗ `Secondly, Once` → ✓ `Secondly, once`;✗ `them. while` → ✓ `them. While`。
 - **标点后漏空格(4546-1 又错 5 处):** ✗ `news.Personally`、`In the past,the`、`time.By`、`news,they`、`quickly,and` → ✓ 标点后空一格。这个错误 8 篇里出现了 8 次,写完专门扫一遍所有句号和逗号。
 - **标点后漏空格(4547-1 又错 4 处)+ 逗号后大写:** ✗ `themselves.They`、`fall.Compared`、`solved.Now`、`happen.Thus` → ✓ 句号后空一格;✗ `For instance, If` → ✓ `For instance, if`(逗号后小写)。
 - **标点后漏空格(4549-1 又错 6 处)+ 句首大写:** ✗ `work.In addition`、`free,so`、`money.Publisers`、`reasonable.On` → ✓ 标点后空一格;✗ `**student**, whether`(句首)→ ✓ `**Students**, whether`;冒号后的从句首字母小写(even though)。
 - **两个完整句子不能用逗号粘(4550-1 一篇 2 处):** ✗ `… time people have**,**For people …`、`… work or study**,**It is not realistic …` → ✓ 句号断开、For 大写;逗号后用小写 it。另:experience**.**Travelers、journey**.**Similarly 句号后漏空格 2 处。
+- **标点后漏空格(4569-1 又错 3 处):** ✗ `books,magazines`、`contrast,online`、`frequently,so` → ✓ 逗号后空一格;另 `books and  magazines` 多打了一个空格。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
 
 ## 18. 表示结果、目的、原因的连接词
 
@@ -576,8 +591,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **because 和 because of 的分工(4550-1):**
   - **because + 完整句子**(主语 + 动词):I stayed at home **because** it was raining。
   - **because of + 名词 / 名词短语**:✗ `**because** there are unique tastes, touches and smells` → ✓ `**because of** the unique tastes, touches and smells of each trip`。后面没有谓语动词,只能用 because of。
+  - **4569-1 又错:** ✗ `**because** print and deliver to news kiosks need time` → ✓ `**because of** the time needed to print them and deliver them to news kiosks`。「印刷和配送所需的时间」是名词短语,用 because of。
 
-出处:401-1、407-1、409-1、3947-1、4550-1
+出处:401-1、407-1、409-1、3947-1、4550-1、4569-1
 
 ## 19. 并列结构:neither … nor … 和 not only … but also …
 
