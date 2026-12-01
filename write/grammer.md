@@ -77,7 +77,7 @@
 | driving(驾驶,动名词) | self-driving(自动驾驶的) |
 | effect(名) | affect(动) |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -108,6 +108,9 @@
 | dangerous behaviour would greatly **reduce** | dangerous behaviour will **be greatly reduced** |
 | e-books can be **download and save** | e-books can be **downloaded and saved** |
 | online information **update** frequently | information online **is updated** frequently |
+| and can be **check** anytime | and these records can be **viewed** anytime |
+| If **posted them** on social media | If **they are posted** on social media |
+| as long as **archieved the purpose** | as long as this purpose **is achieved** |
 
 副词放在 be 前面或后面都对;放在情态动词和 be 之间(should **simply** be accepted)更常见。
 
@@ -134,7 +137,9 @@
 
 **4569-1 被动又错:** ✗ `online information **update** frequently` → ✓ `information online **is updated** frequently`。信息是「被更新」的,用被动 be + 过去分词;另外「网上的信息」= information online,online 要后置(同 knowledge and information online)。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1
+**4630-1 一篇错 3 处被动 + 缺主语:** ① ✗ `and can be **check** anytime` → ✓ `and **these records can be viewed** anytime`(check 的过去分词是 checked,但「被查看/被回顾」更地道用 viewed;另外 can be checked 前面缺主语 these records,不能光一个情态动词开头)。② ✗ `If **posted them** on social media` → ✓ `If **they are posted** on social media`(被动 be + 过去分词 posted;缺主语 they 和 be 动词)。③ ✗ `as long as **archieved the purpose**` → ✓ `as long as this purpose **is achieved**`(目的是「被实现」的,用被动;achieve → achieved)。看到「被、可以被、只要……就被」先想 be + 过去分词,并确认主语在不在。
+
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1
 
 ## 4. make 的三种用法
 
@@ -210,8 +215,9 @@
 | are likely **feel** | are likely **to feel** | be likely to do(3946 后重犯) | 4550-1 |
 | have **make** it easy | have **made** it easy | 现在完成时 have + 过去分词(make → made) | 4550-1 |
 | can **chose** | can **choose** | chose 是 choose 的过去式;情态动词后用原形 | 4550-1 |
+| allowing friends … **fell** the moment | allowing friends … **to enjoy** the moment | **allow sb to do 第 5 次错(4546–4630 连错五篇)**;allow 后接宾语 + to do,to 不能省 | 4630-1 |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1
 
 ## 7. 动词作主语用 doing
 
@@ -334,8 +340,9 @@
 - **4547-1 又错 3 处,都是第三人称单数:** ✗ `**Someone argue**` → ✓ `Some people **argue**`(或 Someone **argues**);✗ `As the technology **become**`(本篇 2 处)→ ✓ `As the technology **becomes**`。**be likely to 结构里 be 动词也不能省:** ✗ `accidents likely fall` → ✓ `the number of accidents **is likely to fall**`。
 - **动名词作主语 + doing 不能当谓语(4549-1,一篇 2 处):** ✗ `building them **waste** money`、`building libraries **wasting** money` → ✓ `building them **wastes** money`。doing 作主语视为单数,且句子必须有真正的限定动词,wasting 单独不能作谓语。
 - **it 作形式主语也是单数(4550-1):** ✗ `it **depend** on how much time people have` → ✓ `it **depends** on …`。
+- **4630-1 一篇错 4 处,主谓一致成当前最大失分点:** ① ✗ `Technological advances **has**` → ✓ `advances **have**`(复数主语,动词不加 s);② ✗ `writing **take** more time` → ✓ `writing **takes**`(动名词 doing 作主语是单数);③ ✗ `the only difference **lie**` → ✓ `difference **lies**`(单数主语);④ ✗ `what **matter** more` → ✓ `what **matters**`(what 引导的从句视为单数)。口诀:**主语是单数 → 动词加 s;主语是复数 → 动词用原形。** 写完每个动词都回头看主语是单还是复。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -511,6 +518,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | TV and internet | TV and **the** internet | **the internet 第 4 次漏 the** | 4550-1 |
 | **a** increase number / **larger** online database / **daily** paper | **an** increasing number / **a** much larger online database / **a** daily newspaper | 元音开头用 an;单数可数加 a;比较级前加 much | 4569-1 |
 | at least previous day / on **eye** | at least **the** previous day / on **the eyes** | 特指加 the;eye 用复数 + the | 4569-1 |
+| **various of** electronic devices | **various** electronic devices | **various / several / many / different 直接加名词,不加 of**;只有 a lot of、a number of、because of 这类才带 of | 4630-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -520,9 +528,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处,连续十篇重犯,是当前第一大问题。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯,是当前第一大问题。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1
 
 ## 16. 所有格 's
 
@@ -569,8 +577,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点后漏空格(4549-1 又错 6 处)+ 句首大写:** ✗ `work.In addition`、`free,so`、`money.Publisers`、`reasonable.On` → ✓ 标点后空一格;✗ `**student**, whether`(句首)→ ✓ `**Students**, whether`;冒号后的从句首字母小写(even though)。
 - **两个完整句子不能用逗号粘(4550-1 一篇 2 处):** ✗ `… time people have**,**For people …`、`… work or study**,**It is not realistic …` → ✓ 句号断开、For 大写;逗号后用小写 it。另:experience**.**Travelers、journey**.**Similarly 句号后漏空格 2 处。
 - **标点后漏空格(4569-1 又错 3 处):** ✗ `books,magazines`、`contrast,online`、`frequently,so` → ✓ 逗号后空一格;另 `books and  magazines` 多打了一个空格。
+- **标点后漏空格(4630-1 又错 8 处,全篇最多):** ✗ `devices.For`、`them,it`、`media,these`、`addition,a`、`diaries.People`、`nostigial,whereas`、`diaries,although`、`purpose,either` → ✓ 每个句号、逗号后面都空一格。写完用「查找 ,」「查找 .」扫一遍,确保标点后都有空格。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1
 
 ## 18. 表示结果、目的、原因的连接词
 
@@ -592,8 +601,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
   - **because + 完整句子**(主语 + 动词):I stayed at home **because** it was raining。
   - **because of + 名词 / 名词短语**:✗ `**because** there are unique tastes, touches and smells` → ✓ `**because of** the unique tastes, touches and smells of each trip`。后面没有谓语动词,只能用 because of。
   - **4569-1 又错:** ✗ `**because** print and deliver to news kiosks need time` → ✓ `**because of** the time needed to print them and deliver them to news kiosks`。「印刷和配送所需的时间」是名词短语,用 because of。
+- **whether 引导「是 A 还是 B」的从句(4630-1):** ✗ `the question of modern technology or traditional method is better` → ✓ `the question of **whether** modern technology or traditional methods are better`。「……的问题」后面要接 **whether** 引导的从句,不能直接用 or 连接两个名词就收尾。另:不能说 `the method **how** we keep memory` → 直接用 `**how** we keep memory` 即可,how 本身 = the way in which,前面不用再加 the method / the way。
 
-出处:401-1、407-1、409-1、3947-1、4550-1、4569-1
+出处:401-1、407-1、409-1、3947-1、4550-1、4569-1、4630-1
 
 ## 19. 并列结构:neither … nor … 和 not only … but also …
 
