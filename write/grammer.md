@@ -60,6 +60,10 @@
   - ✗ `are **concern** about` → ✓ `are **concerned** about`(concern 是动词 / 名词,「担心的」要用形容词 **concerned**;be concerned about = 担心)
   - ✗ `with **precious**` → ✓ `with **precision**`(「精确地」用名词 **precision**;precious 是「珍贵的」,意思完全不同)
   - ✗ `**medicine** industry` → ✓ `**medical** industry`(medicine 是名词「药 / 医学」,修饰名词 industry 要用形容词 **medical**;同类:economic growth、social skills)
+- **4953-1 又错 3 处,词性 / 词形混:**
+  - ✗ `econome development` → ✓ `**economic** development`(econome 是生造词;「经济的」用形容词 **economic**,注意 economic ≠ economics「经济学」)
+  - ✗ `environmental friendly` → ✓ `**environmentally** friendly`(修饰形容词 friendly 要用副词 **environmentally**;同类:physically healthy、socially responsible)
+  - ✗ `nutritional food` → ✓ `**nutritious** food`(nutritional 是「有关营养的」,nutritious 才是「有营养的」;修饰食物用 nutritious)
 
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
@@ -81,7 +85,7 @@
 | driving(驾驶,动名词) | self-driving(自动驾驶的) |
 | effect(名) | affect(动) |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -224,10 +228,11 @@
 | have **alread show** that … | have **already shown** that … | 现在完成时 have + **过去分词**;show → shown | 4940-1 |
 | damage that a human could have **avoid** | damage that a human could have **avoided** | **could have + 过去分词**,表「对过去的推测 / 本可以」;avoid → avoided | 4940-1 |
 | understandable for people **worroy** about | understandable for people **to worry** about | **It is + 形容词 + for sb to do sth**,to 不能省 | 4940-1 |
+| to **grown** vegatables | to **grow** vegetables | to + 原形,不能用过去分词 grown(grow → grew → grown) | 4953-1 |
 
 **could have / must have / should have + 过去分词(4940-1):** 表示对过去事情的推测或「本可以 / 本应该」:✗ `could have **avoid**` → ✓ `could have **avoided**`。结构 = 情态动词 + have + **过去分词**,have 后面永远是过去分词,不能用原形。同类:**must have done**(一定已经……)、**should have done**(本应该……却没做)、**may have done**(可能已经……)。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1
 
 ## 7. 动词作主语用 doing
 
@@ -246,8 +251,9 @@
 407-1 那句还有一个问题:一个句子不能有 master 和 it 两个主语,把动词变成 mastering 之后,it 就多余了。
 
 4546-1 结尾句重犯:中文「人们用社交媒体……带来更多好处」,英文一个句子只能有一个谓语,把「用社交媒体」名词化成 using social media,谓语用单数 brings。
+4953-1 又错:中文「把食物运到世界各地」作主语,英文用动名词:✗ `**shipped** food across the world has environmental consequence` → ✓ `**shipping** food across the world has environmental **consequences**`。shipped 是过去分词(表被动 / 完成),不能作主语;作主语用 doing → shipping。
 
-出处:382-1、407-1、409-1、4546-1
+出处:382-1、407-1、409-1、4546-1、4953-1
 
 ## 8. 动词 + 介词搭配
 
@@ -283,6 +289,8 @@
 | see the world **at** home | see the world **from** home | 「在家就能做到」= do sth from home | 4550-1 |
 | be absorbed **to** live there | become absorbed **in** local life | **be/become absorbed in sth** 介词固定用 in | 4550-1 |
 | reduce the human's trust **for** automation | reduce people's trust **in** automation | **trust in sth / sb**(信任……),介词用 in,不用 for | 4940-1 |
+| those **depend** heavily agriculture | those that **depend** heavily **on** agriculture | **depend on** = 依赖,on 不能漏 | 4953-1 |
+| unsuitable **to grown** some corps | unsuitable **for growing** certain crops | **unsuitable for doing sth**,for 是介词后接 doing;grow → growing | 4953-1 |
 
 - invest money **in** sth;link A **to** B;spend time / money **on** sth。
 - **harm、affect、damage 后面直接接宾语,不加 to。**
@@ -302,7 +310,7 @@
 - **be / become absorbed in(4550-1):** 「沉浸于……」介词固定用 **in**:become absorbed in local life;同类:be interested in、be involved in。
 - **convince 的用法(4940-1):** ✗ `I **convince** that …` → ✓ `I **am convinced** that …`。convince 是及物动词「说服」,主语通常是说服别人的人(convince sb that … = 使某人相信);要表达「我相信 / 我确信」,用被动形式 **be convinced that**(convinced 当形容词,「确信的」)。同类「我感到……」都用 be + 形容词:be worried about、be interested in、be satisfied with。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1
 
 ## 9. 大作文的时态
 
@@ -354,8 +362,9 @@
 - **it 作形式主语也是单数(4550-1):** ✗ `it **depend** on how much time people have` → ✓ `it **depends** on …`。
 - **4630-1 一篇错 4 处,主谓一致成当前最大失分点:** ① ✗ `Technological advances **has**` → ✓ `advances **have**`(复数主语,动词不加 s);② ✗ `writing **take** more time` → ✓ `writing **takes**`(动名词 doing 作主语是单数);③ ✗ `the only difference **lie**` → ✓ `difference **lies**`(单数主语);④ ✗ `what **matter** more` → ✓ `what **matters**`(what 引导的从句视为单数)。口诀:**主语是单数 → 动词加 s;主语是复数 → 动词用原形。** 写完每个动词都回头看主语是单还是复。
 - **4940-1 又错 1 处:** ✗ `where it **assist** in surgery` → ✓ `where it **assists** in surgery`。it 是单数第三人称,一般现在时动词加 s。**主语是单数 → 动词加 s**,哪怕主语是藏在从句里的 it 也不能忘。
+- **4953-1 又错 3 处,集中在第三人称单数:** ① ✗ `Global trade **help**` → ✓ `Global trade **helps**`(trade 单数);② ✗ `which **make** global warming worse` → ✓ `which **makes**`(which 指代前面整件事,单数);③ ✗ `availability **bring** more advantage` → ✓ `availability **brings**`(availability 不可数,视为单数)。口诀:**主语是单数 → 动词加 s**,写完圈出每个动词回头找主语。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -441,8 +450,9 @@
 - **一个名词后面紧跟第二个谓语动词时,中间要加 that / which(4547-1):** ✗ `problems with this technology need to be solved`(读起来像 technology need)→ ✓ `problems with this technology **that** need to be solved`。
 - **whether 引导让步状语从句,从句必须完整(4549-1):** whether **they are** A or B,后面直接接主句谓语;在主语和谓语之间乱插 who 会让主句没有动词。
 - **关系代词 that / which 已经是从句主语时,后面不能再添一个主语(4940-1):** ✗ `machines **that they** can always complete tasks` → ✓ `machines **that** can always complete tasks`。that 指代 machines、在从句里作主语,they 是多余的——一个从句只能有一个主语。同理 ✗ `one of which **is that** the rapid growth` → ✓ `one of which **is** the rapid growth`:one of which is 后面直接接名词短语,不用再加 that;that 是用来引导一个完整句子的,这里 the rapid growth 只是个名词短语。
+- **关系代词指国家 / 事物时用 which / whose,不能用 who(4953-1):** ✗ `the UK, **who** are unsuitable to grow some crops` → ✓ `the UK, **whose** climate is unsuitable **for growing** certain crops`。who 只能指人;表示「……的」用 **whose**(= of which),这里指「英国的气候」。
 
-出处:11847-1、4547-1、4549-1、4940-1
+出处:11847-1、4547-1、4549-1、4940-1、4953-1
 
 ## 13. 「随着」用 As
 
@@ -535,6 +545,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | **various of** electronic devices | **various** electronic devices | **various / several / many / different 直接加名词,不加 of**;只有 a lot of、a number of、because of 这类才带 of | 4630-1 |
 | **robotics** industry / handle **emergence** / **medicine** industry | **the robotics** industry / handle **an emergency** / **the medical** industry | 特指某个产业 / 行业加 **the**;单数可数名词加 **a / an**(emergency 元音开头用 an);industry 前用形容词 medical | 4940-1 |
 | lead to **a higher productivity** | lead to **higher productivity** | **productivity(生产率)不可数**,前面不加 a;同类:efficiency、information、equipment、advice、news | 4940-1 |
+| **limited** choice / other **country** | **a** limited choice / other **countries** | 单数可数名词前加 a;other + 复数名词 | 4953-1 |
+| more **advantage** than **disadvantage** | more **advantages** than **disadvantages** | 泛指的可数名词用复数 | 4953-1 |
+| essential **nutritions** | essential **nutrition** | **nutrition 不可数**,永远不加 s(同 equipment、information、advice) | 4953-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -544,9 +557,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1
 
 ## 16. 所有格 's
 
@@ -595,8 +608,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点后漏空格(4569-1 又错 3 处):** ✗ `books,magazines`、`contrast,online`、`frequently,so` → ✓ 逗号后空一格;另 `books and  magazines` 多打了一个空格。
 - **标点后漏空格(4630-1 又错 8 处,全篇最多):** ✗ `devices.For`、`them,it`、`media,these`、`addition,a`、`diaries.People`、`nostigial,whereas`、`diaries,although`、`purpose,either` → ✓ 每个句号、逗号后面都空一格。写完用「查找 ,」「查找 .」扫一遍,确保标点后都有空格。
 - **标点后漏空格 + 句首小写(4940-1 又错约 10 处,全篇最多):** ✗ `dissappear.Robots`、`occupation.The`、`productivity. people`、`avoid.These`、`robots.Using`、`task,allowing`、`space,robots`、`Additionally,in`、`industry,where`、`losses. they` → ✓ 每个句号、逗号后面都空一格;其中 `productivity. people` 和 `losses. they` 还漏了**句首大写**(句号后第一个字母要大写)。写完专门扫一遍所有 `.` 和 `,`。
+- **标点后漏空格 + 逗号后误大写(4953-1 又错约 6 处):** ✗ `market.This`、`food,the`、`UK ,who`、`cost.For`、`friendly.Otherwise` → ✓ 每个句号、逗号后面都空一格;另外 ✗ `In conclusion, **S**ince` → ✓ `In conclusion, **s**ince`(逗号后用小写,只有句号后才大写)。写完专门扫一遍所有 `.` 和 `,`。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1
 
 ## 18. 表示结果、目的、原因的连接词
 
