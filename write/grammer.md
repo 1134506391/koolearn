@@ -69,6 +69,11 @@
   - ✗ `resource **that is trust**` → ✓ `sources **which they can trust**`(**trust 是名词 / 动词,不能当形容词**;「值得信任的来源」= sources they can trust)
   - ✗ `students **can free to** read them` → ✓ `students can read them **for free**`(**free 是形容词**,不能说 can free to;「免费地」用副词短语 **for free**)
 
+- **5145-1 又错 3 处,全是「该用什么词性 / 词形」搞混:**
+  - ✗ `**wash** machines` → ✓ `**washing** machines`(动词作定语要用动名词 washing,同类:reading materials、swimming pool、waiting room)
+  - ✗ `making us improve **efficiency**` / `made us more **efficiency**` → ✓ `making us **more efficient**` / `made us more **efficient**`(**make sb + 形容词**,efficient 是形容词;efficiency 是名词,不能放在 more 后当「更有效率」)
+  - ✗ `save hours of **homework**` → ✓ `save hours of **housework**`(homework = 作业,housework = 家务,别混)
+
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
 | 名词 | 形容词 |
@@ -89,7 +94,7 @@
 | driving(驾驶,动名词) | self-driving(自动驾驶的) |
 | effect(名) | affect(动) |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -236,10 +241,12 @@
 | understandable for people **worroy** about | understandable for people **to worry** about | **It is + 形容词 + for sb to do sth**,to 不能省 | 4940-1 |
 | to **grown** vegatables | to **grow** vegetables | to + 原形,不能用过去分词 grown(grow → grew → grown) | 4953-1 |
 | should continue **fund** and maintain libraries | should continue **to fund** and maintain libraries | **continue to do sth**,to 不能漏(同 allow sb to do、be likely to do);这篇 allow 没犯,但 continue 漏了 to | 4954-1 |
+| allowed us **complete** many tasks | allowed us **to** complete many tasks | **allow sb to do sth**,to 不能漏 | 5145-1 |
+| enable people **work** from home | enable people **to** work from home | **enable sb to do sth**,to 不能漏(allow / enable 同型) | 5145-1 |
 
 **could have / must have / should have + 过去分词(4940-1):** 表示对过去事情的推测或「本可以 / 本应该」:✗ `could have **avoid**` → ✓ `could have **avoided**`。结构 = 情态动词 + have + **过去分词**,have 后面永远是过去分词,不能用原形。同类:**must have done**(一定已经……)、**should have done**(本应该……却没做)、**may have done**(可能已经……)。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、4954-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、4954-1、5145-1
 
 ## 7. 动词作主语用 doing
 
@@ -300,6 +307,8 @@
 | unsuitable **to grown** some corps | unsuitable **for growing** certain crops | **unsuitable for doing sth**,for 是介词后接 doing;grow → growing | 4953-1 |
 | disagree **this view** / search **information** | disagree **with this view** / search **for** information | disagree / agree + **with**;search + **for**(不及物动词,介词不能漏) | 4954-1 |
 | books and journals **of** libraries / a **deal of** information | books and journals **in** libraries / a **great deal of** information | 「在图书馆里」用 **in** 不用 of;**a great deal of** 固定搭配,great 不能省 | 4954-1 |
+| spend more time **to learn** new skills | spend more time **learning** new skills | **spend time doing sth**,spend 后接 doing 不接 to do | 5145-1 |
+| **regardsing any** location or time zone | **regardless of** location or time zone | **regardless of + 名词** = 无论……;regardsing 不是词 | 5145-1 |
 
 - invest money **in** sth;link A **to** B;spend time / money **on** sth。
 - **harm、affect、damage 后面直接接宾语,不加 to。**
@@ -319,7 +328,7 @@
 - **be / become absorbed in(4550-1):** 「沉浸于……」介词固定用 **in**:become absorbed in local life;同类:be interested in、be involved in。
 - **convince 的用法(4940-1):** ✗ `I **convince** that …` → ✓ `I **am convinced** that …`。convince 是及物动词「说服」,主语通常是说服别人的人(convince sb that … = 使某人相信);要表达「我相信 / 我确信」,用被动形式 **be convinced that**(convinced 当形容词,「确信的」)。同类「我感到……」都用 be + 形容词:be worried about、be interested in、be satisfied with。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1
 
 ## 9. 大作文的时态
 
@@ -350,7 +359,9 @@
 
 **if 真实条件句:从句一般现在时,主句 will / may + 原形(4546-1):** ✗ `If they **spending** too much time …, they may …` → ✓ `If they **spend** too much time …, they may …`。if 从句里不能直接用 doing。
 
-出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1
+**现在完成时表「到现在为止的结果」(5145-1):** ✗ `it **is not given** us more leisure time` → ✓ `it **has not given** us more leisure time`。「到现在为止还没有给我们更多休闲时间」用现在完成时 has not given,不用一般现在时被动 is not given(it is given 是「被给予」,意思也不对)。看到「并没有 / 还没有」先想 have / has not + 过去分词。
+
+出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、5145-1
 
 ## 10. 主谓一致
 
@@ -373,8 +384,9 @@
 - **4940-1 又错 1 处:** ✗ `where it **assist** in surgery` → ✓ `where it **assists** in surgery`。it 是单数第三人称,一般现在时动词加 s。**主语是单数 → 动词加 s**,哪怕主语是藏在从句里的 it 也不能忘。
 - **4953-1 又错 3 处,集中在第三人称单数:** ① ✗ `Global trade **help**` → ✓ `Global trade **helps**`(trade 单数);② ✗ `which **make** global warming worse` → ✓ `which **makes**`(which 指代前面整件事,单数);③ ✗ `availability **bring** more advantage` → ✓ `availability **brings**`(availability 不可数,视为单数)。口诀:**主语是单数 → 动词加 s**,写完圈出每个动词回头找主语。
 - **4954-1 终于 0 错(大进步!):** 4953 刚集中爆发 3 处,这篇一个都没犯——写完圈动词找主语的方法见效了。继续保持:每个动词都回头确认主语是单数还是复数。
+- **5145-1 又错 3 处(刚在 4954 拿到 0 错就回退):** ① ✗ `this **do** not` → ✓ `this **does** not`(this 是单数);② ✗ `**These** advances **has**` → ✓ `**These** advances **have**`(复数主语用 have);③ ✗ `which **led**` → ✓ `which **has led**`(which 指代前面整件事是单数,且表到现在为止的结果用现在完成时)。口诀继续:**圈出每个动词,回头找主语单复数——this / which / 动名词都是单数,动词加 s;复数主语(advances)用 have / are。**
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -503,7 +515,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 4547-1 结尾重犯:两个完整句子(time can be used better / car accidents are less likely)之间只有逗号,加 and 即可。
 
-出处:11847-1、11847-2、382-1、409-1、4547-1
+**5145-1 又错 2 处:** ① ✗ `…each week**, **This** advances has…` → ✓ `…each week**. **These** advances **have**…`(两个句子只用逗号连接,改用句号;同时 This→These、has→have);② ✗ `…has simply changed**, **it** is up to each…` → ✓ `…has simply changed, **and** it is up to each…`(两个完整句子之间加 and)。写完扫一遍:逗号前后是不是各有一个主谓结构?是的话就要加 and / but,或用句号 / 分号断开。
+
+出处:11847-1、11847-2、382-1、409-1、4547-1、5145-1
 
 ## 15. 冠词和单复数
 
@@ -561,6 +575,8 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | essential **nutritions** | essential **nutrition** | **nutrition 不可数**,永远不加 s(同 equipment、information、advice) | 4953-1 |
 | in **library** / **by TV** / quiet study **environment** | in **the** library / **by the** television / **a** quiet study environment | 单数可数名词前加 **a / the**(特指 / 泛指一个) | 4954-1 |
 | reliable **resource** / study **space** / reliable **source** / help **student** / are **place** / from **family** | reliable **resources** / study **spaces** / reliable **sources** / help **students** / are **places** / from **families** | 泛指的可数名词用复数(本篇 6 处) | 4954-1 |
+| in **21st** / **internet**(本篇 2 处)/ reducing **that** time / **a** intense | in **the** 21st **century** / **the** internet / reducing **the** time / **an** intense | 序数词前加 the;**the internet 永远加 the**;特指用 the 不用 that;元音开头用 an | 5145-1 |
+| technological **advance** / use of **machine** / **farmer** / the same **advance** | technological **advances** / use of **machines** / **farmers** / the same **advances** | 泛指的可数名词用复数(本篇 4 处);the same 后也用复数呼应上文 | 5145-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -570,9 +586,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,连续十四篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1
 
 ## 16. 所有格 's
 
@@ -594,7 +610,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 > 382-1 里 `children's social skill`、`children's physical health`、`children's posture` 你都写对了,结尾段写快了才漏掉。
 
-出处:382-1、401-1、409-1、3946-1、3947-1
+- **5145-1 又错 2 处,全是形近代词写快了混淆:** ① ✗ `increase **out** time` → ✓ `increase **our** time`(**our** 是物主代词「我们的」,out 是「向外」);② ✗ `made **use** more efficient` → ✓ `made **us** more efficient`(**us** 是宾格「我们」,use 是「使用」)。our / us 写反,写完把物主代词和宾格圈出来看一眼。
+
+出处:382-1、401-1、409-1、3946-1、3947-1、5145-1
 
 ## 17. 标点和大小写
 
@@ -623,8 +641,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点后漏空格 + 句首小写(4940-1 又错约 10 处,全篇最多):** ✗ `dissappear.Robots`、`occupation.The`、`productivity. people`、`avoid.These`、`robots.Using`、`task,allowing`、`space,robots`、`Additionally,in`、`industry,where`、`losses. they` → ✓ 每个句号、逗号后面都空一格;其中 `productivity. people` 和 `losses. they` 还漏了**句首大写**(句号后第一个字母要大写)。写完专门扫一遍所有 `.` 和 `,`。
 - **标点后漏空格 + 逗号后误大写(4953-1 又错约 6 处):** ✗ `market.This`、`food,the`、`UK ,who`、`cost.For`、`friendly.Otherwise` → ✓ 每个句号、逗号后面都空一格;另外 ✗ `In conclusion, **S**ince` → ✓ `In conclusion, **s**ince`(逗号后用小写,只有句号后才大写)。写完专门扫一遍所有 `.` 和 `,`。
 - **标点后漏空格(4954-1 又错约 16 处,全篇最多,比 4953 的 6 处翻了快 3 倍):** ✗ `online.I`、`space,and`、`Firstly,libraries`、`charge.Although`、`trust.By`、`librarians,and`、`need.Furthermore`、`online,but`、`libraries.This`、`study.At`、`smartphons.In`、`efficiently.For`、`example,in`、`China,many`、`activities.Many`、`people,and` → ✓ 每个句号、逗号后面都空一格。这是这篇失分最多的错误,写完用「查找 .」「查找 ,」逐个扫一遍,确保标点后都有空格。
+- **标点后漏空格约 13 处(仍是全篇最多)+ 逗号拼接 2 处 + 段尾漏句号 1 处(5145-1):** ✗ `time.While`、`easily.For`、`instance,in`、`efficiency,which`、`before.Similarly`、`home,reducing`、`week,This`、`time,making`、`demands.Because`、`zone.Many`、`Additionally,machines`、`market.As`、`jobs,and` → ✓ 每个句号、逗号后面都空一格。另外两个句子不能只用逗号连接(本篇 2 处:`week,This`→改句号、`changed, it`→加 and),每段最后一句也要有句号(开头段漏了)。写完用「查找 .」「查找 ,」逐个扫一遍。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1
 
 ## 18. 表示结果、目的、原因的连接词
 
