@@ -86,6 +86,8 @@
   - ✗ `overcome **difficults**` → ✓ `overcome **difficulties**`(「困难」名词是 difficulty,复数 **difficulties**;difficults 不是词)
   - ✗ `learning opportunies and **convenince service**` → ✓ `learning opportunities and **convenient services**`(修饰名词 services 用形容词 **convenient**;convenience 是名词,convenince 还拼错;泛指用复数 services)
 
+- **8768-1 又错 1 处词性:** ✗ `young people's **read and write** ability` → ✓ `young people's **reading and writing** ability`。修饰名词 ability 要用动名词 **reading / writing**,不能用动词原形 read / write;同类:reading materials、washing machines、swimming pool。
+
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
 | 名词 | 形容词 |
@@ -106,7 +108,7 @@
 | driving(驾驶,动名词) | self-driving(自动驾驶的) |
 | effect(名) | affect(动) |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -174,7 +176,9 @@
 
 **8747-1 被动又错 1 处(缺过去分词):** ✗ `can be **use** to encourage …` → ✓ `can be **used** to encourage …`。被动 = **be + 过去分词**,use → **used**(规则变化直接加 d)。5449 是漏 be 动词,这篇是 be 后面漏过去分词——两种被动错误轮着犯。写完圈出每个 be 动词(am / is / are / was / were / be / been),查后面是不是过去分词。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1
+**8768-1 被动又错 1 处(缺过去分词):** ✗ `skills have been **harm** by …` → ✓ `skills have been **harmed** by …`。被动 = **be + 过去分词**,harm → **harmed**(规则变化直接加 ed)。和 8747 的 can be use 同一类:be 动词后面漏了过去分词。写完圈出每个 be 动词,查后面是不是过去分词。
+
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1
 
 ## 4. make 的三种用法
 
@@ -328,6 +332,7 @@
 | spend more time **to learn** new skills | spend more time **learning** new skills | **spend time doing sth**,spend 后接 doing 不接 to do | 5145-1 |
 | **regardsing any** location or time zone | **regardless of** location or time zone | **regardless of + 名词** = 无论……;regardsing 不是词 | 5145-1 |
 | a clear advantage **than** heavy printed books | a clear advantage **over** heavy printed books | **advantage over** = 比……有优势,介词用 over,不用 than | 5449-1 |
+| spend much time **to read**(2 处)/ concentrate **long** texts / ability **of reading** | spend much time **reading** / concentrate **on** long texts / ability **to read** long texts | **spend time doing**(不用 to do);**concentrate on**(on 不能漏);**ability to do**(不用 of doing) | 8768-1 |
 
 - invest money **in** sth;link A **to** B;spend time / money **on** sth。
 - **harm、affect、damage 后面直接接宾语,不加 to。**
@@ -347,7 +352,7 @@
 - **be / become absorbed in(4550-1):** 「沉浸于……」介词固定用 **in**:become absorbed in local life;同类:be interested in、be involved in。
 - **convince 的用法(4940-1):** ✗ `I **convince** that …` → ✓ `I **am convinced** that …`。convince 是及物动词「说服」,主语通常是说服别人的人(convince sb that … = 使某人相信);要表达「我相信 / 我确信」,用被动形式 **be convinced that**(convinced 当形容词,「确信的」)。同类「我感到……」都用 be + 形容词:be worried about、be interested in、be satisfied with。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1
 
 ## 9. 大作文的时态
 
@@ -409,7 +414,9 @@
 - **5449-1 又回到 0 错(大进步!):** 5145 刚回退 3 处,这篇一个没犯——写完圈动词找主语的方法有效,继续保持:每个动词都回头确认主语是单数还是复数,尤其 this / which / 动名词作主语。
 - **8747-1 又回退 4 处(刚在 5449 拿到 0 错就重犯,说明这篇没执行检查):** ① ✗ `Mobile phones and the internet **benefits** elderly` → ✓ `… internet **benefit** …`(主语是复数 phones and internet,动词不加 s);② ✗ `the internet **offer** many …` → ✓ `the internet **offers** …`(internet 单数,动词加 s);③ ✗ `**which allow** seniors …` → ✓ `**which allows** …`(which 指代整件事,单数);④ ✗ `**which save** the long waits` → ✓ `**which saves** …`(which 指代整件事,单数)。**刚见效的方法不能丢——每篇都执行:圈出每个动词,回头找主语,单数加 s、复数用原形。**
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1
+- **8768-1 又错 2 处(连续两篇都错,但在减少:8747 错 4 处 → 8768 错 2 处):** ① ✗ `because it **encourage** …` → ✓ `because it **encourages** …`;② ✗ `it **weaken** their ability …` → ✓ `it **weakens** …`。主语 **it** 是单数第三人称,一般现在时动词加 s。圈动词找主语的方法在见效(4→2),但必须每篇执行,不能这篇做下篇忘。
+
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -550,7 +557,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **8747-1 又错 1 处:** ✗ `can offer **patience guidance, help** seniors overcome …` → ✓ `can offer **patient guidance and help** seniors overcome …`。两个动词(offer / help)之间不能只用逗号连接,要加 **and**。写完扫一遍:逗号前后是不是各有一个主谓结构?是的话就要加 and / but,或用句号断开。
 
-出处:11847-1、11847-2、382-1、409-1、4547-1、5145-1、5449-1、8747-1
+**8768-1 又错 1 处:** ✗ `**Then** they type on their devices, **spell-checker** … correct mistakes` → 两个独立句(they type / spell-checker correct)之间只有逗号,是逗号拼接。改法:把 **Then** 改成 **When**(「当他们打字时」),前半句变成时间状语从句,逗号就合法了:✓ `**When** they type on their devices, the spell-checker … corrects mistakes`。写完扫一遍:逗号前后是不是各有一个主谓结构?是的话要么加 and / but,要么把前句改成从句(When / While / Although)。
+
+出处:11847-1、11847-2、382-1、409-1、4547-1、5145-1、5449-1、8747-1、8768-1
 
 ## 15. 冠词和单复数
 
@@ -612,6 +621,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | technological **advance** / use of **machine** / **farmer** / the same **advance** | technological **advances** / use of **machines** / **farmers** / the same **advances** | 泛指的可数名词用复数(本篇 4 处);the same 后也用复数呼应上文 | 5145-1 |
 | **e-reader** / **smartphone** / **environmental** perspective(漏冠词)/ printed **book**(2 处)/ certain **group** / some **group** | **an** e-reader / **a** smartphone / **an** environmental perspective / printed **books** / certain **groups** / some **groups** | 单数可数名词前加 **a / an**(e-reader、environmental 元音开头用 an);泛指的可数名词用复数 | 5449-1 |
 | **internet**(本篇 5 处漏 the)/ modern digital **ages** / **age group**(漏 the)/ **app** / close **relationship** / online **disscuss group** / daily **lfie** / **doctor's appointment**(漏 a)/ enjoy **advantages**(漏 the)/ **convenince service** | **the internet** / **the** modern digital **age** / **the** age group / **apps** / close **relationships** / online **discussion groups** / daily **lives** / **a** doctor's appointment / enjoy **the** advantages / **convenient services** | **the internet 永远加 the**(本篇漏 5 次);单数可数名词前加 **a / the**;泛指的可数名词用复数 | 8747-1 |
+| heavy use of **computer** / the same **mistake** / academic **articgle** / read **book** / much of **time** | heavy use of **computers** / the same **mistakes** / academic **articles** / read **books** / much of **their** time | 泛指的可数名词用复数;time 前加物主代词 **their** | 8768-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -621,9 +631,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1
 
 ## 16. 所有格 's
 
@@ -680,7 +690,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点后漏空格 5 处 + 逗号前多空格 1 处 + 句首小写 1 处 + 逗号拼接 1 处(5449-1):** ✗ `convenience.With`、`important,because`、`way.For`、`experience.Besides`、`read.Although`(句号 / 逗号后漏空格);✗ `chair ,enjoying`(逗号前多空格、逗号后漏空格);✗ `**there** are`(句首小写 → **There**);✗ `…technology, meanwhile, but it will remain…`(两个句子逗号连接 → 用 while)。写完用「查找 .」「查找 ,」逐个扫一遍:标点后必须有空格、句首必须大写、逗号前后不能是两个完整句子。
 - **标点后漏空格 6 处(8747-1,与 5449 持平):** ✗ `ages,mobiles`、`opportunities.For`、`For instance,elderly`、`group,and`、`step.When`、`meet.With` → ✓ 每个句号、逗号后面都空一格。这篇没有句首小写、没有逗号前多空格,只有漏空格——写完用「查找 .」「查找 ,」逐个扫一遍就能全抓住。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1
+- **标点后漏空格 2 处 + 句首小写 1 处(8768-1):** ✗ `this view,because`、`few lines.Over` → ✓ 标点后空一格;✗ `**reading** skills are also affected`(句首小写)→ ✓ `**Reading** skills …`。标点降到约 3 处,在好转,但句首小写这种低级错还在——写完用「查找 .」「查找 ,」扫空格,再扫每段第一个字母是不是大写。
+
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1
 
 ## 18. 表示结果、目的、原因的连接词
 
