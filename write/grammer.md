@@ -88,6 +88,8 @@
 
 - **8768-1 又错 1 处词性:** ✗ `young people's **read and write** ability` → ✓ `young people's **reading and writing** ability`。修饰名词 ability 要用动名词 **reading / writing**,不能用动词原形 read / write;同类:reading materials、washing machines、swimming pool。
 
+- **9084-1 又错 6 处词性(从 8768 的 1 处反弹到 6 处):** ① ✗ `the **actually** quality` → ✓ `the **actual** quality`(修饰名词 quality 用形容词 **actual**,actually 是副词);② ✗ `wrong purchasing decision and **disappoint**` → ✓ `… and **disappointment**`(and 连接名词 decision 和 **disappointment**,不能用动词 disappoint);③ ✗ `online **interactive** brings` → ✓ `online **interaction** brings`(主语要用名词 **interaction**,interactive 是形容词);④ ✗ `from the **comfortable** of homes` → ✓ `from the **comfort** of their homes`(the + 名词,**comfort** 是名词,comfortable 是形容词);⑤ ✗ `quality of **live**` → ✓ `quality of **life**`(生活 = life,live 是动词);⑥ ✗ `have **difficult** moving around` → ✓ `have **difficulty** moving around`(have difficulty doing sth,**difficulty** 是名词)。写完扫每个名词前的修饰词:是形容词还是名词?of / the 后面是不是名词?
+
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
 | 名词 | 形容词 |
@@ -108,7 +110,7 @@
 | driving(驾驶,动名词) | self-driving(自动驾驶的) |
 | effect(名) | affect(动) |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -333,6 +335,7 @@
 | **regardsing any** location or time zone | **regardless of** location or time zone | **regardless of + 名词** = 无论……;regardsing 不是词 | 5145-1 |
 | a clear advantage **than** heavy printed books | a clear advantage **over** heavy printed books | **advantage over** = 比……有优势,介词用 over,不用 than | 5449-1 |
 | spend much time **to read**(2 处)/ concentrate **long** texts / ability **of reading** | spend much time **reading** / concentrate **on** long texts / ability **to read** long texts | **spend time doing**(不用 to do);**concentrate on**(on 不能漏);**ability to do**(不用 of doing) | 8768-1 |
+| **isolate with** society / **Even though** video calls / **instead** arranging / **serach** products | **isolate from** society / **Even on** video calls / **instead of** arranging / **search for** products | **isolate from**(不是 with);**even on** video calls(even though 接从句);**instead of doing**(of 后接 doing);**search for**(search 不及物,介词不能漏) | 9084-1 |
 
 - invest money **in** sth;link A **to** B;spend time / money **on** sth。
 - **harm、affect、damage 后面直接接宾语,不加 to。**
@@ -352,7 +355,7 @@
 - **be / become absorbed in(4550-1):** 「沉浸于……」介词固定用 **in**:become absorbed in local life;同类:be interested in、be involved in。
 - **convince 的用法(4940-1):** ✗ `I **convince** that …` → ✓ `I **am convinced** that …`。convince 是及物动词「说服」,主语通常是说服别人的人(convince sb that … = 使某人相信);要表达「我相信 / 我确信」,用被动形式 **be convinced that**(convinced 当形容词,「确信的」)。同类「我感到……」都用 be + 形容词:be worried about、be interested in、be satisfied with。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1
 
 ## 9. 大作文的时态
 
@@ -416,7 +419,9 @@
 
 - **8768-1 又错 2 处(连续两篇都错,但在减少:8747 错 4 处 → 8768 错 2 处):** ① ✗ `because it **encourage** …` → ✓ `because it **encourages** …`;② ✗ `it **weaken** their ability …` → ✓ `it **weakens** …`。主语 **it** 是单数第三人称,一般现在时动词加 s。圈动词找主语的方法在见效(4→2),但必须每篇执行,不能这篇做下篇忘。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1
+- **9084-1 又错 4 处(刚在 8768 降到 2 处就反弹回 4 处,圈动词找主语没执行):** ① ✗ `**which lead** to …` → ✓ `**which leads** to …`(which 指代整件事,单数,动词加 s);② ✗ `**people has** a far wider choice` → ✓ `**people have** …`(people 复数,动词用原形);③ ✗ `**internet enable** them` → ✓ `**internet enables** them`(internet 单数,动词加 s);④ ✗ `**everything present** some challenges` → ✓ `**everything presents** …`(everything 是单数,动词加 s)。8768 刚见效(4→2),这篇又回到 4 处——**圈动词找主语必须每篇执行,不能这篇做下篇忘。**
+
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -622,6 +627,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | **e-reader** / **smartphone** / **environmental** perspective(漏冠词)/ printed **book**(2 处)/ certain **group** / some **group** | **an** e-reader / **a** smartphone / **an** environmental perspective / printed **books** / certain **groups** / some **groups** | 单数可数名词前加 **a / an**(e-reader、environmental 元音开头用 an);泛指的可数名词用复数 | 5449-1 |
 | **internet**(本篇 5 处漏 the)/ modern digital **ages** / **age group**(漏 the)/ **app** / close **relationship** / online **disscuss group** / daily **lfie** / **doctor's appointment**(漏 a)/ enjoy **advantages**(漏 the)/ **convenince service** | **the internet** / **the** modern digital **age** / **the** age group / **apps** / close **relationships** / online **discussion groups** / daily **lives** / **a** doctor's appointment / enjoy **the** advantages / **convenient services** | **the internet 永远加 the**(本篇漏 5 次);单数可数名词前加 **a / the**;泛指的可数名词用复数 | 8747-1 |
 | heavy use of **computer** / the same **mistake** / academic **articgle** / read **book** / much of **time** | heavy use of **computers** / the same **mistakes** / academic **articles** / read **books** / much of **their** time | 泛指的可数名词用复数;time 前加物主代词 **their** | 8768-1 |
+| rely on **internet**(2 处漏 the)/ daily **commute** / **stress** of rush-hour / from comfortable of **homes** / weaken **relationship**(2 处)/ wrong purchasing **decision** / when **problem** arise / positive **effect** / negative **one** | rely on **the internet** / **the** daily **commute** / **the stress** of rush-hour / from the comfort of **their homes** / weaken **relationships** / wrong purchasing **decisions** / when **problems** arise / positive **effects** / negative **ones** | **the internet 永远加 the**(本篇漏 2 次);特指加 **the**;homes 前加物主代词 **their**;泛指的可数名词用复数 | 9084-1 |
 
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
@@ -631,9 +637,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1
 
 ## 16. 所有格 's
 
@@ -657,7 +663,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 - **5145-1 又错 2 处,全是形近代词写快了混淆:** ① ✗ `increase **out** time` → ✓ `increase **our** time`(**our** 是物主代词「我们的」,out 是「向外」);② ✗ `made **use** more efficient` → ✓ `made **us** more efficient`(**us** 是宾格「我们」,use 是「使用」)。our / us 写反,写完把物主代词和宾格圈出来看一眼。
 
-出处:382-1、401-1、409-1、3946-1、3947-1、5145-1
+- **9084-1 又错 1 处所有格:** ✗ `notice **other's** body language` → ✓ `notice **others'** body language`(「别人的」指很多人,复数 others 以 s 结尾,所有格只加 **'** → **others'**,不是 other's)。最简单的写法是 **other people's** body language。
+
+出处:382-1、401-1、409-1、3946-1、3947-1、5145-1、9084-1
 
 ## 17. 标点和大小写
 
@@ -692,7 +700,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 - **标点后漏空格 2 处 + 句首小写 1 处(8768-1):** ✗ `this view,because`、`few lines.Over` → ✓ 标点后空一格;✗ `**reading** skills are also affected`(句首小写)→ ✓ `**Reading** skills …`。标点降到约 3 处,在好转,但句首小写这种低级错还在——写完用「查找 .」「查找 ,」扫空格,再扫每段第一个字母是不是大写。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1
+- **标点后漏空格 6 处 + 标点前多空格 1 处 + 顿号 2 处 + 句首小写 1 处(9084-1,从 8768 的约 3 处反弹到约 9 处):** ✗ `downsides.For`、`disappoint.In`、`communicate,they`、`efficience.Remote`、`traffic.Additionally`、`Nevertheless,spenging`(句号 / 逗号后漏空格);✗ `For instance 后多空格`;✗ `Shopee、TikTok`(中文顿号 → 英文用逗号 **Shopee, TikTok and Amazon**);✗ `shoes. **w**hich`(句首小写 → 句号后第一个字母大写)。标点从约 3 反弹到约 9——写完用「查找 .」「查找 ,」扫空格这步没执行。
+
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1
 
 ## 18. 表示结果、目的、原因的连接词
 
