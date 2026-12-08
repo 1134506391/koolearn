@@ -96,6 +96,7 @@
 
 - **10500-1 又错 1 处词性:** ✗ `emotional **connect**` → ✓ `**an** emotional **connection**`(「情感联系」用名词 **connection**,connect 是动词;单数可数名词前加 **an**)。**修饰名词用名词 / 动名词;of / the / 形容词后接名词,不是动词。**
 - **10510-1 又错 3 处词性:** ① ✗ `whether **scientist** or natural method` → ✓ `whether **scientific techniques** or …`(scientist 是「科学家」,这里要形容词 **scientific** 修饰名词 techniques,「科学技术」= scientific techniques);② ✗ `**healthy** benefits` → ✓ `**health** benefits`(「健康益处」用名词 **health** 作定语,healthy 是形容词「健康的」);③ ✗ `**environmental** friendly` → ✓ `**environmentally** friendly`(修饰形容词 friendly 要用副词 **environmentally**,同 4953)。**修饰名词用形容词,修饰形容词 / 动词用副词(ly);「健康益处」= health benefits。**
+- **11536-1 又错 4 处词性:** ① ✗ `**advance** technology` → ✓ `**advanced** technology`(修饰名词 technology 用形容词 **advanced**);② ✗ `a **limit** role` → ✓ `a **limited** role`(修饰名词 role 用形容词 **limited**);③ ✗ `the **efficient**` → ✓ `the **efficiency**`(the 后接名词,**efficiency** 是名词);④ ✗ `real-time data **share**` → ✓ `real-time data **sharing**`(动名词 **sharing** 作名词,同 reading materials、training programmes)。**修饰名词用形容词;the / of 后接名词;动名词作名词。**
 
 **比较级构成(4547-1):** 单音节词直接加 -er(safe → safer、fast → faster),**前面不能再加 more**;多音节词才用 more( more important、more expensive)。不规则:good → better、bad → worse、far → farther。
 
@@ -117,7 +118,7 @@
 | driving(驾驶,动名词) | self-driving(自动驾驶的) |
 | effect(名) | affect(动) |
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -285,7 +286,8 @@
 - **10500-1 又错 2 处:** ① ✗ `no chance to **built**` → ✓ `no chance to **build**`(**to + 原形**,不能用过去式 built);② ✗ `people who they have **meet**` → ✓ `people who they have **met**`(**现在完成时 = have + 过去分词**,meet → met)。**看到 to 后面必须是原形;看到 have / has 后面必须是过去分词。**
 - **10510-1 又错 1 处完成时:** ✗ `has clearly **improve** crop yield` → ✓ `has clearly **improved** crop yields`(现在完成时 = have / has + **过去分词**,improve → improved)。**看到 have / has 后面必须是过去分词(+ed),不能用原形。**
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、4954-1、5145-1、8747-1、10183-1、10500-1、10510-1
+- **11536-1 又错 3 处:** ① ✗ `enable goods and business people **travel**` → ✓ `enable … **to** travel`(**enable sb to do**,to 不能漏);② ✗ `allow companies **work** together` → ✓ `allow companies **to** work`(**allow sb to do**);③ ✗ `have greatly **expand**` → ✓ `have greatly **expanded**`(现在完成时 = have + **过去分词**,expand → expanded)。**看到 enable / allow 后面必须是 to do;看到 have / has 后面必须是过去分词(+ed)。**
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、4954-1、5145-1、8747-1、10183-1、10500-1、10510-1、11536-1
 
 ## 7. 动词作主语用 doing
 
@@ -357,6 +359,7 @@
 | **by** a small chat / **by** face to face | **through** small talk / **face to face**(删 by) | **through** 表「通过某个渠道」;**face to face** 是副词短语,前面不加 by | 10500-1 |
 | **under** properly regulated / feed **milliions** people | **when** properly regulated / feed **billions of** people | **when + 过去分词**表「在被……时」(under 是介词,不能接形容词);**billions of + 复数**(of 不能漏) | 10510-1 |
 
+| the need **that** frequent travel | the need **for** frequent travel | **need + 名词**用介词 **for**(不用 that 引导;that 是引导从句的) | 11536-1 |
 - invest money **in** sth;link A **to** B;spend time / money **on** sth。
 - **harm、affect、damage 后面直接接宾语,不加 to。**
 - **break into 后面必须有宾语**(break into **it** / **the system**)。
@@ -375,7 +378,7 @@
 - **be / become absorbed in(4550-1):** 「沉浸于……」介词固定用 **in**:become absorbed in local life;同类:be interested in、be involved in。
 - **convince 的用法(4940-1):** ✗ `I **convince** that …` → ✓ `I **am convinced** that …`。convince 是及物动词「说服」,主语通常是说服别人的人(convince sb that … = 使某人相信);要表达「我相信 / 我确信」,用被动形式 **be convinced that**(convinced 当形容词,「确信的」)。同类「我感到……」都用 be + 形容词:be worried about、be interested in、be satisfied with。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1
 
 ## 9. 大作文的时态
 
@@ -451,7 +454,8 @@
 - **10500-1 只错 1 处(从 10183 的 6 处降到 1 处,大进步!):** ✗ `Online communication sometimes **make** people feel …` → ✓ `… sometimes **makes** …`(communication 不可数,单数主语动词加 s)。**圈动词找主语这篇执行了,从 6 处降到 1 处,方法有效——继续每篇都做。**
 - **10510-1 又错 4 处(从 10500 的 1 处反弹到 4 处,圈动词找主语没执行;但这篇全是自己写的,正好暴露真实水平):** ① ✗ `the two approaches **has** each merits` → ✓ `**have** their merits`(approaches 复数);② ✗ `biotechnology **has** clearly improve` → ✓ `**have** clearly improved`(主语是 modification、fertilizers 和 biotechnology 三样并列,复数);③ ✗ `damages soil quality and **reduce** biodiversity` → ✓ `and **reduces**`(主语是 heavy use,单数);④ ✗ `This balanced approach **ensure**` → ✓ `approach **ensures**`(approach 单数,动词加 s)。**10500 降到 1 处说明方法有效,10510 反弹到 4 处说明没执行——圈动词找主语必须每篇都做。**
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1
+- **11536-1 又错 4 处(和 10510 持平,连续两篇都错 4 处,圈动词找主语还是没执行;这篇也是自己写的,正好暴露真实水平):** ① ✗ `international trade and cooperation **has**` → ✓ `**have**`(trade 和 cooperation 并列,复数主语);② ✗ `which **reduce** the need` → ✓ `which **reduces**`(which 指代整件事,单数);③ ✗ `transportation **play** a limited role` → ✓ `transportation **plays**`(transportation 不可数,单数);④ ✗ `technology **increase** the efficiency` → ✓ `technology **increases**`(technology 不可数,单数)。**and 连接的并列主语是复数用 have;which 指代整件事、不可数单数(technology / transportation)动词加 s。圈动词找主语必须每篇都做。**
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -548,7 +552,8 @@
 - **关系代词指国家 / 事物时用 which / whose,不能用 who(4953-1):** ✗ `the UK, **who** are unsuitable to grow some crops` → ✓ `the UK, **whose** climate is unsuitable **for growing** certain crops`。who 只能指人;表示「……的」用 **whose**(= of which),这里指「英国的气候」。
 - **关系代词 who / that 不能省(4954-1):** ✗ `students from family **cannnot afford** these materials` → ✓ `students from families **who** cannot afford these materials`。families 后面紧跟谓语动词 cannot afford,中间要加 **who** 作从句主语(指人用 who);同时 family→families 用复数。看到「名词 + 动词」紧挨、动词修饰前面名词的,就要补关系代词。
 
-出处:11847-1、4547-1、4549-1、4940-1、4953-1、4954-1
+- **关系代词 that 不能省(11536-1):** ✗ `industries **depend on** digital service` → ✓ `industries **that** depend on digital services`。industries 后面紧跟谓语动词 depend,中间要加 **that** 作从句主语(同 4547 的 problems … need → that need);service→services 用复数。看到「名词 + 动词」紧挨、动词修饰前面名词的,就要补关系代词。
+出处:11847-1、4547-1、4549-1、4940-1、4953-1、4954-1、11536-1
 
 ## 13. 「随着」用 As
 
@@ -669,6 +674,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | online **platform** / business **relationship** / own **eye** / business **meeting** / **emotional** connection / **production** process / **video** call / **extra** time | online **platforms** / business **relationships** / own **eyes** / business **meetings** / **an** emotional **connection** / **the** production process / **a** video call / **the** extra time | 泛指的可数名词用复数;单数可数名词 / 特指加 **a / the** | 10500-1 |
 | natural **method** / crop **yield** / purely natural **approach** / and **fertilizer** / in **1960s** | natural **methods** / crop **yields** / purely natural **methods** / and **fertilizers** / in **the** 1960s | 泛指的可数名词用复数;年代前加 **the** | 10510-1 |
 
+| transport **system** / long **distance** / overseas **patner** / negotiate **contract** / digital **service** / **platform** such as Amazon | **systems** / **distances** / **partners** / **contracts** / **services** / **platforms** | 泛指的可数名词用复数(本篇约 6 处) | 11536-1 |
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
 **注意 experience 两个意思(409-1):** 「经验」不可数(have experience in teaching);「一次/一种体验」可数,要加 a:**a** richer experience。
@@ -677,9 +683,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1
 
 ## 16. 所有格 's
 
@@ -749,7 +755,8 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点 3 处,从 10183 的约 4 处降到约 3 处,继续好转(10500-1):** ✗ `dinner.**P**eople`、`online.**F**or instance`(句号后漏空格 → 标点后空一格);✗ `generally  trust`(多了一个空格 → 不要两个空格)。**标点降到 3,说明「查找 .」「查找 ,」查空格这篇执行了——继续保持;同时注意不要多打空格。**
 - **标点 8 处(漏空格 7 + 句首小写 1),从 10500 的约 3 处反弹到约 8 处(10510-1):** ✗ `demand.**G**enetic`、`1960s,**n**ew`、`famine.**W**ith`、`2050,**s**upporters`、`benefits.**T**hey`、`hand,**a**lthouht`、`solution,**s**uch`(句号 / 逗号后漏空格 → 标点后空一格);✗ `**s**cientifict`(句首小写 → **S**cientific,句号后首字母大写)。**标点从 3 反弹到 8,说明「查找 .」「查找 ,」查空格这篇没执行——写完用查找功能扫一遍所有句号和逗号,再扫每段第一个字母是不是大写。**
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1
+- **标点 7 处(漏空格 6 + 逗号后误大写 1),从 10510 的约 8 处略降到约 7 处(11536-1):** ✗ `role.**I**n`、`reliablely.**F**or`、`instance,**a**fforable`、`factories,**o**fficies`、`business.**M**odern`、`role.**F**urthermore`(句号 / 逗号后漏空格 → 标点后空一格);✗ `markets, **A**lthough`(逗号后误大写 → 逗号后用小写,或另起一句用句号 + 大写)。**写完用查找功能扫一遍所有 . 和 , 查标点空格;逗号后小写,句号后才大写。**
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1
 
 ## 18. 表示结果、目的、原因的连接词
 
@@ -830,4 +837,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 - 同类易混三形:speak-spoke-spoken、break-broke-broken、take-took-taken。
 
-出处:407-1、409-1、3946-1、4546-1、4547-1、4550-1
+### 并列动词形式要一致(11536-1)
+
+- ✗ `allow company representatives to meet overseas partners face to face, **built** trust and negotiate contracts` → ✓ `… to meet …, **build** trust and negotiate contracts`。allow sb **to** do 后面是三个并列动词(meet、build、negotiate),都要用**原形**;built 是过去式,破坏了平行。看到 and 连接的几个动词,逐个核对形式是否一致(都原形 / 都 -ing / 都过去式)。
+出处:407-1、409-1、3946-1、4546-1、4547-1、4550-1、11536-1
