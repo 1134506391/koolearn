@@ -121,8 +121,9 @@
 **380-1 词尾 / 词性 2 处:** ① ✗ `far less **connvenice**` → ✓ `far less **convenient**`(**less 后面加形容词**,convenient 是形容词,不是名词 convenience);② ✗ `still enjoy **read**` → ✓ `still enjoy **reading**`(**enjoy + 动名词 doing**,不能加原形 read)。同类:finish doing、mind doing、avoid doing。
 **383-1 词尾 / 词性 3 处:** ① ✗ `hand-eye **coordenating**`(×2)→ ✓ `hand-eye **coordination**`(「协调能力」是名词,用名词 **coordination**,coordenating 是动名词且拼错);② ✗ `take **actively** part` → ✓ `take **active** part`(part 是名词,前面用形容词 **active** 修饰,不用副词 actively)。同类:electronic(形)→ electronic **devices**;efficiency(名)/ efficiently(副)。
 - **387-1**:complicate issues→**complicated** issues(形容词修饰名词)、one-side views→**one-sided** views(形容词加 ed)。
+- **3261-1**:as little **harmful** as possible→as little **harm** as possible(as little 后接名词,harmful 形容词→harm 名词)。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -196,8 +197,9 @@
 **10510-1 又错 2 处被动:** ① ✗ `drones **are apply** water and fertilizer` → ✓ `drones **are used to apply** water and fertilizer`(被动 = be + 过去分词,「被用来施」= are used to apply,不能写 are apply);② ✗ `where they **need**` → ✓ `where they **are needed**`(水和肥料是「被需要」的,用被动 are needed)。**写完圈出每个 be 动词(am / is / are / be),查后面是不是过去分词;看到「被……」先想 be + 过去分词。**
 
 **380-1 被动又错 3 处:** ① ✗ `newspapers **need to print**` → ✓ `newspapers **need to be printed**`(报纸是「被印刷」的,need to be + 过去分词);② ✗ `**deliever** to shops` → ✓ `**be delivered** to shops`(「被运送」用被动,deliever → **delivered**);③ ✗ `reports **will publish** online` → ✓ `reports **will be published** online`(报道是「被发布」的)。**看到「被印刷 / 被运送 / 被发布」先写 be + 过去分词,写完圈出每个 be 动词查后面是不是过去分词。**
+- **3261-1**:after the details of a crime **be** widely reported→**are** widely reported(被动 = be + 过去分词,主语 details 复数,be→are,不能用原形 be)。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1
 
 ## 4. make 的三种用法
 
@@ -392,8 +394,9 @@
 - **383-1 介词又错 3 处:** ① ✗ `In other **world**` → ✓ `In other **words**`(固定搭配 in other words,world 是「世界」,words 是「话」);② ✗ `harmful **for** children's` → ✓ `harmful **to** children's`(「对……有害」= harmful **to**,不用 for);③ ✗ `spend a lot of time **to watch** TV` → ✓ `spend a lot of time **watching** TV`(**spend time doing**,花时间做某事)。
 - **387-1**:think by themselves→think **for** themselves(独立思考)、think carefully what→think carefully **about** what、warning public health risks→warning **the public about** health risks、without questions→without **question**(固定搭配)。
 - **3260-1**:spend time to talk→spend time **talking**(spend + doing)、even they→even **when** they(even 不能直接接句子,要加 when)。
+- **3261-1**:reporting **crime**→reporting **on** crime、keep the public informed **trend**→informed **about** crime trends、inform the public **key** information→inform the public **about** key information。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1
 
 ## 9. 大作文的时态
 
@@ -477,8 +480,9 @@
 - **383-1 又错 1 处(从 380 的 2 处降到 1 处,继续改善但圈动词找主语还是没全执行):** ✗ `playing computer games **give** children's brains` → ✓ `... **gives** ...`(**动名词短语 playing computer games 作主语,是单数**,动词加 s)。**圈出动词 give,回头找主语——主语是 playing computer games 这件事,单数,动词用 gives。口诀:主语是单数,动词就加 s。**
 - **387-1**:profeesional write→**professionals** write(主语复数,动词用原形)、newspaper are→**newspapers** are(主语和动词单复数一致)。
 - **3260-1**:being reached at all times improve→**improves**(动名词短语作主语=单数)、staying in touch…become→**has** become、this culture are→**is**、which greatly increase→which greatly **increases**(which 指代整件事=单数)。
+- **3261-1**:which **raise**→which **has raised**(which 指代整件事=单数)、the general public **gain**→**gains**(public 单数)、public **need**→**needs**。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -706,6 +710,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | children's **brain** / in puzzle **game** / **these** information / take actively **part** | children's **brains** / in puzzle **games** / **this** information / take **an active** part | 泛指的可数名词用复数;information 不可数用 this;单数可数名词前加 **an**;形容词修饰名词 | 383-1 |
 | 387-1 | 约 9 处(连续二十七篇) | see newspaper → newspapers、Since newspaper → newspapers、reading newspaper → newspapers、newspaper are → newspapers are、people's idea → ideas(×2)、international relationship → relationships、different resource → sources、its owner → their owners(本篇 newspaper → newspapers 约 4 处,关键词反复翻车) |
 | 3260-1 | 约 4 处(连续二十八篇) | friend→friends、at weekend→at weekends、private life→private lives、face-to-face relationship→relationships(另漏冠词 2 处:outweigh the positive 漏 the、achieve a healthy 漏 a) |
+| 3261-1 | 约 15 处(连续二十九篇) | crime→crimes、victim→victims、family→families、description→descriptions、method→methods、report→reports、detail→details、place→places、trend→trends、type→types、way→ways、fact→facts、restriction→restrictions(另漏冠词 9 处:the media、the public、a duty 等) |
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
 **注意 experience 两个意思(409-1):** 「经验」不可数(have experience in teaching);「一次/一种体验」可数,要加 a:**a** richer experience。
@@ -714,14 +719,15 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。
 
 **380-1 约 9 处仍是这篇最多的语法错误(泛指复数 + 漏冠词 + 大洲前多加 the):** newspaper → **newspapers**(约 9 处,泛指复数);the event / about event → **events**;with smartphone → with **a** smartphone(单数可数名词前加 a);in **the** Europe → in Europe(大洲 / 国家前不加 the)。**写完把每个名词圈出来:前面没 a / the / my 又可数的,要么变复数要么加冠词;大洲、国家、城市前不加 the。**
 **383-1 约 4 处:** children's brain → **brains**、in puzzle game → **games**(泛指复数);these information → **this** information(information 不可数);take actively part → take **an active** part(单数可数名词前加 an,且用形容词 active 修饰名词 part)。**每个名词前面问:泛指用复数,还是单数加冠词?不可数名词(information)不加 s、用 this 不用 these。**
 - **387-1**:see newspaper→see **newspapers**、Since newspaper→Since **newspapers**、reading newspaper→reading **newspapers**、newspaper are→**newspapers** are、people's idea→people's **ideas**(×2)、international relationship→international **relationships**、different resource→different **sources**、its owner→**their owners**(本篇 newspaper→newspapers 约 4 处,关键词反复翻车)。
 - **3260-1**:friend→**friends**、at weekend→at **weekends**、private life→private **lives**、face-to-face relationship→**relationships**(泛指复数);outweigh **the** positive、achieve **a** healthy work-life balance(漏冠词)。
+- **3261-1**:crime→**crimes**、victim→**victims**、family→**families**、description→**descriptions**、method→**methods**、report→**reports**、detail→**details**、place→**places**、trend→**trends**、type→**types**、way→**ways**、fact→**facts**、restriction→**restrictions**(泛指复数约 15 处);**the** media、**the** public、**a** duty、of **a** crime(漏冠词 9 处)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1
 
 ## 16. 所有格 's
 
@@ -797,8 +803,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **标点 3 处,从 380 的约 8 处降到约 3 处,明显好转(383-1):** ✗ `actively.**C**hildren`(句号后漏空格)、`**to think**`(tothink,词间漏空格)、`Theremore,**g**ames`(逗号后漏空格)→ ✓ 标点后空一格、词与词之间空一格。**标点从约 8 降到约 3,说明「查找 .」「查找 ,」查空格这篇执行得很好——继续保持。**
 - **387-1**:Today,**n**ewspapers(逗号后漏空格)、regularly.**F**or(句号后漏空格)、influenced ** **heavily(双空格)、read,**m**ay(逗号后漏空格)、newspaper ** **is(双空格)、**C**onsequently(句首小写)。
 - **3260-1**:time.**W**hile、society.**W**orkers、time.**L**ikewise、Likewise,**S**taying、However,**t**his、obvious.**W**ord、time.**A**s、exhaustain.**A**nother、safety.**M**any、immediately,**e**ven、driving,**w**hich、effects.**W**hen、time,**t**his(13 处漏空格)、**U**ndeniably(句首小写)。
+- **3261-1**:controled.**T**he、information,**s**uch、themselve.**H**owever(3 处漏空格)、In conclusion, **A**lthough(逗号后误大写)、to victims and public(句末漏句号)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1
 
 ## 18. 表示结果、目的、原因的连接词
 
