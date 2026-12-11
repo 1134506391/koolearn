@@ -122,8 +122,10 @@
 **383-1 词尾 / 词性 3 处:** ① ✗ `hand-eye **coordenating**`(×2)→ ✓ `hand-eye **coordination**`(「协调能力」是名词,用名词 **coordination**,coordenating 是动名词且拼错);② ✗ `take **actively** part` → ✓ `take **active** part`(part 是名词,前面用形容词 **active** 修饰,不用副词 actively)。同类:electronic(形)→ electronic **devices**;efficiency(名)/ efficiently(副)。
 - **387-1**:complicate issues→**complicated** issues(形容词修饰名词)、one-side views→**one-sided** views(形容词加 ed)。
 - **3261-1**:as little **harmful** as possible→as little **harm** as possible(as little 后接名词,harmful 形容词→harm 名词)。
+- **4559-1 又错 1 处词性(4555 没犯,翻回):** ✗ `**tradition** news industry` → ✓ `**traditional** news industry`(修饰名词 industry 用形容词 traditional,tradition 是名词)。写完扫每个名词前的修饰词:修饰名词用形容词。
+- **4559-1 比较级 1 处:** ✗ `a much **wide** range` → ✓ `a much **wider** range`(much 后面用比较级 wider,不用原级 wide;同 4547 的比较级构成)。看到 much / far / a lot 后面立刻把形容词变比较级。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1、4559-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -200,8 +202,9 @@
 - **3261-1**:after the details of a crime **be** widely reported→**are** widely reported(被动 = be + 过去分词,主语 details 复数,be→are,不能用原形 be)。
 - **4347-1 又错 1 处被动(3634 没犯,这篇回退):** ✗ `should not be **judge**` → ✓ `should not be **judged**`(被动 = be + 过去分词,judge → judged,不能用原形)。写完圈出每个 be 动词(am / is / are / be / been),查后面是不是过去分词。
 - **4555-1 又错 1 处被动:** ✗ `before **checking it**` → ✓ `before **it has been checked**`(信息是被核实的,用被动)。圈出每个 be 动词查过去分词;注意「信息被核实」这类逻辑被动。
+- **4559-1 又错 3 处:** ① ✗ `reading news can now more cheaply` → ✓ `news can now **be read**`(新闻被读,用被动,原句还缺动词);② ✗ `can be **update**` → ✓ `can be **updated**`(be + 过去分词);③ ✗ `broadcasts **did not cover**` → ✓ `**are not covered**`(新闻被报道,用被动)。圈出每个 be 动词查过去分词;新闻「被读 / 被更新 / 被报道」都用被动。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1、4347-1、4555-1
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1、4347-1、4555-1、4559-1
 
 ## 4. make 的三种用法
 
@@ -440,8 +443,9 @@
 **10510-1 时态 1 处(历史例子用现在时):** ✗ `rice **help** India greatly improve food production` → ✓ `rice **helped** India …`(1960s 是过去的历史例子,用**一般过去时** helped,不是现在时 help)。**讲过去发生的事(历史例子、年代)用一般过去时;讲普遍现状 / 一般事实才用一般现在时。**
 
 **380-1 时态 2 处(讲过去却用现在时):** ✗ `In the past, people **have to** buy a newspaper … if they **want to** get information` → ✓ `In the past, people **had to** buy … if they **wanted to** get …`。**In the past 是过去时间状语**,句子用一般过去时:have → **had**、want → **wanted**。看到 yesterday / in the past / 具体年代,动词立刻变过去式。
+- **4559-1 时态 2 处:** ① ✗ `the rise of online news **came** at the expense` → ✓ `**has come** at the expense`(趋势到现在为止,用现在完成时 has come,不用过去式 came);② ✗ `traditional newspaper and broadcasts **did not cover**` → ✓ `**are not covered**`(讲普遍情况用一般现在时,不用过去时 did)。讲趋势 / 现状用现在时或现在完成时,不要用过去时。
 
-出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、5145-1、5449-1、10183-1、10510-1、380-1
+出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、5145-1、5449-1、10183-1、10510-1、380-1、4559-1
 
 ## 10. 主谓一致
 
@@ -724,6 +728,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | 3634-1 | 约 11 处(连续三十篇) | affair→affairs、newspaper(×3)→newspapers、event→events、worker→workers、phone→phones、other→others、website→websites、discussion→discussions(另漏冠词 7 处:an internet-connected device、a smartphone、a tablet、a kiosk、the television、a particular time、the latest news) |
 | 4347-1 | 约 4 处(连续三十一篇) | reason→reasons、need→needs(×2)、decision→decisions(另漏冠词 4 处:the advertising industry、the screens、an effective、the latest smartphone;多冠词 2 处:the subway trains、the sales) |
 | 4555-1 | 约 6 处(连续三十二篇) | gathering→gatherings、conversation→conversations(×2)、message→messages、relationship→relationships、source→sources(另漏冠词 3 处:the COVID-19 pandemic、a replacement、the headlines) |
+| 4559-1 | 约 3 处(连续三十三篇) | newspaper(×2)→newspapers、Story→Stories(另漏冠词 4 处:the TV、a shop、the traditional news industry、an event) |
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
 **注意 experience 两个意思(409-1):** 「经验」不可数(have experience in teaching);「一次/一种体验」可数,要加 a:**a** richer experience。
@@ -732,7 +737,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。4559-1 约 3 处,连续三十三篇重犯。
 
 **380-1 约 9 处仍是这篇最多的语法错误(泛指复数 + 漏冠词 + 大洲前多加 the):** newspaper → **newspapers**(约 9 处,泛指复数);the event / about event → **events**;with smartphone → with **a** smartphone(单数可数名词前加 a);in **the** Europe → in Europe(大洲 / 国家前不加 the)。**写完把每个名词圈出来:前面没 a / the / my 又可数的,要么变复数要么加冠词;大洲、国家、城市前不加 the。**
 **383-1 约 4 处:** children's brain → **brains**、in puzzle game → **games**(泛指复数);these information → **this** information(information 不可数);take actively part → take **an active** part(单数可数名词前加 an,且用形容词 active 修饰名词 part)。**每个名词前面问:泛指用复数,还是单数加冠词?不可数名词(information)不加 s、用 this 不用 these。**
@@ -744,8 +749,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **4347-1 不可数 2 处:** advertisings→**advertising**(advertising 不可数,不加 s)、these information→**this** information(information 不可数,用 this 不用 these)。
 - **4555-1**:gathering→**gatherings**、conversation→**conversations**(×2)、message→**messages**、relationship→**relationships**、source→**sources**(泛指复数约 6 处);**the** COVID-19 pandemic、**a** replacement、**the** headlines(漏冠词 3 处)。
 - **4555-1 不可数 1 处:** daily **communications**→**communication**(不可数不加 s)。
+- **4559-1**:newspaper(×2)→**newspapers**、Story→**Stories**(泛指复数约 3 处);**the** TV、**a** shop、**the** traditional news industry、**an** event(a→an)(漏冠词 / 冠词错 4 处)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1
 
 ## 16. 所有格 's
 
@@ -825,8 +831,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **3634-1**:time.**For** instance(句号后漏空格)、misleading,**most**(逗号后漏空格)、website  **have**(双空格)、on TV.  **they**(句号后双空格)、**they** 句首小写(共 5 处)。写完查找 . 和 , 查空格,确认只有一个空格、下一个单词首字母大写。
 - **4347-1**:trains.**W**hile(句号后漏空格)、decision.**S**econdly(句号后漏空格)(共 2 处)。写完查找 . 和 , 查空格,确认标点后空一格。
 - **4555-1**:can **  **access(双空格)、The **  **major(双空格)、newspapers.**It**、videos.**Face**、effects.**Theremore**(句号后漏空格 3 处)、activities(**such**(括号前缺逗号空格)、meetings)(段末缺句号)(共 7 处)。查找 . 和 , 查空格,确认标点后空一格、句末有句号。
+- **4559-1**:greatly**,**moving(逗号后漏空格)、development**,**(段末逗号→句号)、quickly.**People**、sleeping.**In**、misunderstanding.**For**(句号后漏空格 3 处)(共 5 处)。查找 . 和 , 查空格,确认标点后空一格、句末有句号。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1
 
 ## 18. 表示结果、目的、原因的连接词
 
