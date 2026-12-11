@@ -198,8 +198,9 @@
 
 **380-1 被动又错 3 处:** ① ✗ `newspapers **need to print**` → ✓ `newspapers **need to be printed**`(报纸是「被印刷」的,need to be + 过去分词);② ✗ `**deliever** to shops` → ✓ `**be delivered** to shops`(「被运送」用被动,deliever → **delivered**);③ ✗ `reports **will publish** online` → ✓ `reports **will be published** online`(报道是「被发布」的)。**看到「被印刷 / 被运送 / 被发布」先写 be + 过去分词,写完圈出每个 be 动词查后面是不是过去分词。**
 - **3261-1**:after the details of a crime **be** widely reported→**are** widely reported(被动 = be + 过去分词,主语 details 复数,be→are,不能用原形 be)。
+- **4347-1 又错 1 处被动(3634 没犯,这篇回退):** ✗ `should not be **judge**` → ✓ `should not be **judged**`(被动 = be + 过去分词,judge → judged,不能用原形)。写完圈出每个 be 动词(am / is / are / be / been),查后面是不是过去分词。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1、4347-1
 
 ## 4. make 的三种用法
 
@@ -483,8 +484,9 @@
 - **3260-1**:being reached at all times improve→**improves**(动名词短语作主语=单数)、staying in touch…become→**has** become、this culture are→**is**、which greatly increase→which greatly **increases**(which 指代整件事=单数)。
 - **3261-1**:which **raise**→which **has raised**(which 指代整件事=单数)、the general public **gain**→**gains**(public 单数)、public **need**→**needs**。
 - **3634-1 又错 4 处(从 3261 的 3 处升到 4 处,略升,圈动词找主语还是没执行):** ① ✗ `**it allow**` → ✓ `**it allows**`(it 单数);② ✗ `and **give**` → ✓ `and **gives**`(it 单数);③ ✗ `everyone **have**` → ✓ `everyone **has**`(everyone 单数);④ ✗ `and **allow**` → ✓ `and **allows**`(This 单数)。**圈出每个动词,回头找主语:it / everyone / This / which 都是单数,动词加 s。**
+- **4347-1 又错 3 处(从 3634 的 4 处降到 3 处,略降但圈动词找主语还是没执行):** ① ✗ `advertising often **persude**` → ✓ `advertising often **persuades**`(advertising 不可数单数);② ✗ `advertisings **tell**` → ✓ `advertising **tells**`(advertising 不可数单数);③ ✗ `advertising ... often **persuade**` → ✓ `advertising ... often **persuades**`(advertising 不可数单数)。**圈出每个动词,回头找主语:advertising / information / news 都是不可数单数,动词加 s。**
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -715,6 +717,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | 3260-1 | 约 4 处(连续二十八篇) | friend→friends、at weekend→at weekends、private life→private lives、face-to-face relationship→relationships(另漏冠词 2 处:outweigh the positive 漏 the、achieve a healthy 漏 a) |
 | 3261-1 | 约 15 处(连续二十九篇) | crime→crimes、victim→victims、family→families、description→descriptions、method→methods、report→reports、detail→details、place→places、trend→trends、type→types、way→ways、fact→facts、restriction→restrictions(另漏冠词 9 处:the media、the public、a duty 等) |
 | 3634-1 | 约 11 处(连续三十篇) | affair→affairs、newspaper(×3)→newspapers、event→events、worker→workers、phone→phones、other→others、website→websites、discussion→discussions(另漏冠词 7 处:an internet-connected device、a smartphone、a tablet、a kiosk、the television、a particular time、the latest news) |
+| 4347-1 | 约 4 处(连续三十一篇) | reason→reasons、need→needs(×2)、decision→decisions(另漏冠词 4 处:the advertising industry、the screens、an effective、the latest smartphone;多冠词 2 处:the subway trains、the sales) |
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
 **注意 experience 两个意思(409-1):** 「经验」不可数(have experience in teaching);「一次/一种体验」可数,要加 a:**a** richer experience。
@@ -723,7 +726,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。
 
 **380-1 约 9 处仍是这篇最多的语法错误(泛指复数 + 漏冠词 + 大洲前多加 the):** newspaper → **newspapers**(约 9 处,泛指复数);the event / about event → **events**;with smartphone → with **a** smartphone(单数可数名词前加 a);in **the** Europe → in Europe(大洲 / 国家前不加 the)。**写完把每个名词圈出来:前面没 a / the / my 又可数的,要么变复数要么加冠词;大洲、国家、城市前不加 the。**
 **383-1 约 4 处:** children's brain → **brains**、in puzzle game → **games**(泛指复数);these information → **this** information(information 不可数);take actively part → take **an active** part(单数可数名词前加 an,且用形容词 active 修饰名词 part)。**每个名词前面问:泛指用复数,还是单数加冠词?不可数名词(information)不加 s、用 this 不用 these。**
@@ -731,8 +734,10 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **3260-1**:friend→**friends**、at weekend→at **weekends**、private life→private **lives**、face-to-face relationship→**relationships**(泛指复数);outweigh **the** positive、achieve **a** healthy work-life balance(漏冠词)。
 - **3261-1**:crime→**crimes**、victim→**victims**、family→**families**、description→**descriptions**、method→**methods**、report→**reports**、detail→**details**、place→**places**、trend→**trends**、type→**types**、way→**ways**、fact→**facts**、restriction→**restrictions**(泛指复数约 15 处);**the** media、**the** public、**a** duty、of **a** crime(漏冠词 9 处)。
 - **3634-1**:affair→**affairs**、newspaper→**newspapers**(×3)、event→**events**、worker→**workers**、phone→**phones**、other→**others**、website→**websites**、discussion→**discussions**(泛指复数约 11 处);**an** internet-connected device、**a** smartphone、**a** tablet、**a** kiosk、**the** television、**a** particular time、**the** latest news(漏冠词 7 处)。
+- **4347-1**:reason→**reasons**、need→**needs**(×2)、decision→**decisions**(泛指复数约 4 处);**the** advertising industry、**the** screens、**an** effective、**the** latest smartphone(漏冠词 4 处);**the** subway trains→subway trains、increase **the** sales→increase sales(多冠词 2 处)。
+- **4347-1 不可数 2 处:** advertisings→**advertising**(advertising 不可数,不加 s)、these information→**this** information(information 不可数,用 this 不用 these)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1
 
 ## 16. 所有格 's
 
@@ -810,8 +815,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **3260-1**:time.**W**hile、society.**W**orkers、time.**L**ikewise、Likewise,**S**taying、However,**t**his、obvious.**W**ord、time.**A**s、exhaustain.**A**nother、safety.**M**any、immediately,**e**ven、driving,**w**hich、effects.**W**hen、time,**t**his(13 处漏空格)、**U**ndeniably(句首小写)。
 - **3261-1**:controled.**T**he、information,**s**uch、themselve.**H**owever(3 处漏空格)、In conclusion, **A**lthough(逗号后误大写)、to victims and public(句末漏句号)。
 - **3634-1**:time.**For** instance(句号后漏空格)、misleading,**most**(逗号后漏空格)、website  **have**(双空格)、on TV.  **they**(句号后双空格)、**they** 句首小写(共 5 处)。写完查找 . 和 , 查空格,确认只有一个空格、下一个单词首字母大写。
+- **4347-1**:trains.**W**hile(句号后漏空格)、decision.**S**econdly(句号后漏空格)(共 2 处)。写完查找 . 和 , 查空格,确认标点后空一格。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1
 
 ## 18. 表示结果、目的、原因的连接词
 
