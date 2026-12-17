@@ -132,8 +132,9 @@
 - **9959-1 又错 2 处词性(9548 犯了,继续):** ① ✗ `regular **expose**`→ ✓ `regular **exposure**`(regular 是形容词,后接名词 exposure,expose 是动词);② ✗ `limit **create** freedom`→ ✓ `limit **creative** freedom`(修饰名词 freedom 用形容词 creative,create 是动词)。圈出名词/动词查词性:形容词后接名词、修饰名词用形容词。
 - **10736-1 又错 1 处词性(9959 犯了,继续):** ✗ `a better **understand**` → ✓ `a better **understanding**`(better 是形容词,后接名词 understanding,understand 是动词)。圈出名词/动词查词性:形容词后接名词。
 - **11336-1 又错 2 处词性(10736 犯了,继续):** ① ✗ **ordinary's** routines → ✓ **ordinary people's** routines(ordinary 是形容词,不能加 's 当名词);② ✗ **globalism** world → ✓ **globalised** world(globalism 是名词「全球主义」,修饰 world 要用形容词 globalised)。圈出名词前的修饰词:形容词修饰名词,不能直接拿形容词加 's 或拿名词当形容词用。
+- 11775-1：programmes base on→programmes based on(动词 base 误用为形容词,应 based)。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1、4559-1、4856-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1、4559-1、4856-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -215,8 +216,9 @@
 - **5343-1 被动 / 句式 1 处:** personal time that should relax → personal time **that should be spent relaxing**(time 不能自己 relax,「时间被用来」用被动 should be + 过去分词 spent,后接动名词 relaxing)。圈出每个 be 动词 / should,查后面是不是过去分词,并确认主语是不是动作承受者。
 - **9088-1 又错 1 处被动(8207 没犯,翻回):** ✗ `nobody enjoy being **watching**`→ ✓ `nobody enjoys being **watched**`(被动 = be / being + **过去分词**,watch→watched,不能用 watching)。圈出每个 be / being,查后面是不是过去分词。
 - **10736-1 又错 1 处被动(9959 没犯,翻回):** ✗ `money that **would spent**` → ✓ `money that **would be spent**`(被动 = would be + 过去分词,缺 be)。圈出每个情态动词 / be,查后面是不是 be + 过去分词,并确认主语是动作承受者。
+- 11775-1：entertainment deliever→entertainment is delivered;something recommemd→something recommended(被动需 be+过去分词)。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1、4347-1、4555-1、4559-1、4856-1、5343-1、9088-1、10736-1
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1、4347-1、4555-1、4559-1、4856-1、5343-1、9088-1、10736-1、11775-1
 
 ## 4. make 的三种用法
 
@@ -427,8 +429,9 @@
 - **9548-1 又错 2 处介词(9088 犯了,继续):** ① ✗ `disagree **this view**`→ ✓ `disagree **with** this view`(**disagree with** sth,漏 with);② ✗ `attention **on** bright side`→ ✓ `attention **to** the bright side`(**pay attention to**,on→to)。圈出 disagree / attention 查固定搭配。
 - **9959-1 又错 2 处介词(9548 犯了,继续):** ① ✗ `a ban **for** them`→ ✓ `a ban **on** them`(**a ban on** sth 固定搭配);② ✗ `they **choose from**`→ ✓ `they **choose**`(choose 已是及物动词,后面直接跟宾语,from 多余)。圈出 ban / choose 查固定搭配。
 - **11336-1 又错 1 处介词(10736 没犯,翻回):** ✗ predict further trend **of** politics → ✓ predict future trends **in** politics(「……方面的趋势」用 trends **in**,不用 of)。圈出 trend / interest / effect 等名词,查后面介词搭配。
+- 11775-1：the change of lifestyle→changes in lifestyles(表「在……方面的变化」用 in,不用 of)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、5343-1、8207-1、9088-1、9548-1、9959-1、11336-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、5343-1、8207-1、9088-1、9548-1、9959-1、11336-1、11775-1
 
 ## 9. 大作文的时态
 
@@ -470,8 +473,9 @@
 - **4559-1 时态 2 处:** ① ✗ `the rise of online news **came** at the expense` → ✓ `**has come** at the expense`(趋势到现在为止,用现在完成时 has come,不用过去式 came);② ✗ `traditional newspaper and broadcasts **did not cover**` → ✓ `**are not covered**`(讲普遍情况用一般现在时,不用过去时 did)。讲趋势 / 现状用现在时或现在完成时,不要用过去时。
 - **4856-1 时态 3 处:**what happen→what **happened**、where is happen→where **it happened**、who is involved→who **was** involved——描述已经发生的事用一般过去时,三个动词都要变过去式。
 - **9088-1 时态 2 处:** ① ✗ `reports that **shown**`→ ✓ `reports that **show**`(that 指代 reports,一般现在时用原形 show,shown 是过去分词);② ✗ `The privilege they enjoy **came** at a price`→ ✓ `**comes** at a price`(讲一般事实用一般现在时 comes,不用过去式 came)。讲普遍现状 / 一般事实用一般现在时,不要用过去式。
+- 11775-1：the days when...regularly gather→gathered(过去的日子用一般过去时);schedules become→have become(变化到现在用现在完成时)。
 
-出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、5145-1、5449-1、10183-1、10510-1、380-1、4559-1、4856-1、9088-1
+出处:11847-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、5145-1、5449-1、10183-1、10510-1、380-1、4559-1、4856-1、9088-1、11775-1
 
 ## 10. 主谓一致
 
@@ -528,8 +532,9 @@
 - **9959-1 主谓一致 1 处(与 9548 的 1 处持平,圈动词找主语继续执行):** ✗ `films and **game is** a way`→ ✓ `films and **games are** a way`(主语 films and games 复数,game→games、动词用 are 不是 is)。圈出每个动词回头找主语:复数主语用 are / 原形。
 - **10736-1 主谓一致 3 处(从 9959 的 1 处回升到 3 处,圈动词找主语没执行):** ① ✗ `advertising **have**` → ✓ `advertising **has**`(advertising 不可数单数);② ✗ `consumption **help**` → ✓ `consumption **helps**`(consumption 不可数单数);③ ✗ `A and B **has** reduced` → ✓ `A and B **have** reduced`(并列主语 A and B 是复数)。圈出每个动词回头找主语:不可数单数加 s、A and B 并列用 have。
 - **11336-1 主谓一致 1 处(从 10736 的 3 处降到 1 处,保持住):** ✗ news **have** a real effect → ✓ news **has** a real effect(**news 不可数,单数意义**,动词用 has)。圈出每个动词回头找主语:不可数名词(news / information / advertising)作主语,动词加 s。
+- 11775-1：family are→is、member like→enjoys、which make→makes、it weaken→weakens(主语单数,动词加 s)。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -610,8 +615,9 @@
 **380-1 中文语序 1 处:** ✗ `everything **waht are happening** anywhere in the world, **reports on it will publish** online almost mediately` → ✓ `**When something happens** anywhere in the world, **reports are published** online almost immediately`。原句是中文思维直译(「世界上正在发生的一切,关于它的报道会立刻在网上发布」),英文要拆成 **When 从句 + 主句**,主句用被动 are published;waht → **what** 是拼写错但这里直接改成 When 更自然。写完读一遍:像不像正常英文句子?不像就拆开重写。
 - **4555-1 又错 1 处(意思写反,立场写反——最严重):** ✗ `more **advantages** than **disadvantages**` → ✓ `more **disadvantages** than **advantages**`(想表达「弊大于利」却写成「利大于利」,和正文结尾相反!)。**写完读一遍开头段,逐词确认立场没写反。**
 - **9548-1 中文语序 2 处(9088 没犯,翻回):** ① ✗ `The most important **of qualities**`→ ✓ `The most important **qualities of news**`(「新闻最重要的品质」= the most important qualities of news,of 不能放 qualities 前,且漏 of news);② ✗ `people **both understand the success**`→ ✓ `people **understand both the successes**`(both 放动词后修饰两个宾语:understand both A and B;success 与 problems 并列用复数 successes)。翻译先想英文语序,不要逐字直译中文。
+- 11775-1：may not others interest→may not interest the others;what exactly→exactly what;people like to watch…alone is→the preference for watching…alone is(英语语序)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4954-1、5449-1、8747-1、10183-1、10500-1、380-1、4555-1、9548-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4954-1、5449-1、8747-1、10183-1、10500-1、380-1、4555-1、9548-1、11775-1
 
 ## 12. 关系代词不能省
 
@@ -776,6 +782,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | 9959-1 | 约 5 处(连续四十篇) | 漏冠词 2 处:On one hand→the、entertainment industry→the;泛指复数 3 处:video game→games、films and game→games、government→governments |
 | 10736-1 | 约 7 处(连续四十一篇) | 漏冠词 2 处:platform→a、environment→the;泛指复数 4 处:item→items、experience→experiences、service→services、choice→choices;不可数 1 处:these information→this |
 | 11336-1 | 约 13 处(连续四十二篇) | 漏冠词 5 处:Middle East→the、quality→the、outlook→an、follow news→the、following news→the;泛指复数 6 处:newspaper→newspapers、school→schools、expense→expenses、individual→individuals、price→prices、trend→trends;不可数 2 处:these information/these news→this |
+| 11775-1 | 约 13 处(连续四十三篇) | 漏冠词 1 处:narrower outlook→a;泛指复数 12 处:change→changes、lifestyle→lifestyles(×2)、platform→platforms、service→services、explianation→explanations、relationship→relationships、opinion→opinions、interest→interests、conversation→conversations、kind→kinds、culture→cultures |
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
 **注意 experience 两个意思(409-1):** 「经验」不可数(have experience in teaching);「一次/一种体验」可数,要加 a:**a** richer experience。
@@ -784,7 +791,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。4559-1 约 3 处,连续三十三篇重犯。4856-1 约 6 处,连续三十四篇重犯。5343-1 约 5 处,连续三十五篇重犯。8089-1 约 9 处,连续三十六篇重犯。 8207-1 约 4 处,连续三十七篇重犯。 9088-1 约 8 处,连续三十八篇重犯。 9548-1 约 8 处,连续三十九篇重犯。 9959-1 约 5 处,连续四十篇重犯。 10736-1 约 7 处,连续四十一篇重犯。 11336-1 约 13 处,连续四十二篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。4559-1 约 3 处,连续三十三篇重犯。4856-1 约 6 处,连续三十四篇重犯。5343-1 约 5 处,连续三十五篇重犯。8089-1 约 9 处,连续三十六篇重犯。 8207-1 约 4 处,连续三十七篇重犯。 9088-1 约 8 处,连续三十八篇重犯。 9548-1 约 8 处,连续三十九篇重犯。 9959-1 约 5 处,连续四十篇重犯。 10736-1 约 7 处,连续四十一篇重犯。 11336-1 约 13 处,连续四十二篇重犯。 11775-1 约 13 处,连续四十三篇重犯。
 
 **380-1 约 9 处仍是这篇最多的语法错误(泛指复数 + 漏冠词 + 大洲前多加 the):** newspaper → **newspapers**(约 9 处,泛指复数);the event / about event → **events**;with smartphone → with **a** smartphone(单数可数名词前加 a);in **the** Europe → in Europe(大洲 / 国家前不加 the)。**写完把每个名词圈出来:前面没 a / the / my 又可数的,要么变复数要么加冠词;大洲、国家、城市前不加 the。**
 **383-1 约 4 处:** children's brain → **brains**、in puzzle game → **games**(泛指复数);these information → **this** information(information 不可数);take actively part → take **an active** part(单数可数名词前加 an,且用形容词 active 修饰名词 part)。**每个名词前面问:泛指用复数,还是单数加冠词?不可数名词(information)不加 s、用 this 不用 these。**
@@ -806,8 +813,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **9959-1 约 5 处(连续四十篇重犯):** 漏冠词 2 处——**On the one hand** 漏 the、**the entertainment industry** 漏 the;泛指复数 3 处——video game→**games**、films and game→**games**、government→**governments**。圈出每个名词:前面没 a/the/my 又可数的,泛指用复数、单数加冠词。
 - **10736-1 约 7 处(连续四十一篇重犯):** 漏冠词 2 处——platform→**a** platform、environment→**the** environment;泛指复数 4 处——item→**items**、experience→**experiences**、service→**services**、choice→**choices**;不可数 1 处——these information→**this** information。圈出每个名词:前面没 a/the/my 又可数的泛指用复数、单数加冠词;不可数名词(information)用 this 不用 these。
 - **11336-1 约 13 处(连续四十二篇重犯):** 漏冠词 5 处——Middle East→**the** Middle East、quality→**the** quality、outlook→**an** international outlook、follow news→follow **the** news、following news→following **the** news;泛指复数 6 处——newspaper→**newspapers**、school→**schools**、expense→**expenses**、individual→**individuals**、price→**prices**、trend→**trends**;不可数 2 处——these information→**this** information、these news→**this** news。圈出每个名词:前面没 a/the/my 又可数的泛指用复数、单数加冠词;不可数名词(information / news)用 this 不用 these。
+- 11775-1：narrower outlook→a narrower outlook(漏冠词 a);泛指复数 12 处:change→changes、lifestyle→lifestyles、platform→platforms、service→services、explianation→explanations、relationship→relationships、opinion→opinions、interest→interests、conversation→conversations、kind→kinds、culture→cultures。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1
 
 ## 16. 所有格 's
 
@@ -898,8 +906,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **9548-1 标点 / 空格 4 处(与 9088 的 4 持平):** 句号后漏空格 1 处——difficults.**For**;多余逗号 2 处——rescuing other, can、society, they can(Only 倒装前不用逗号);句末缺句号 1 处——feel happey 末尾缺句号。写完查找 . 和 , 确认标点后空一格、不多余逗号、句末有句号。
 - **10736-1 标点 / 空格 6 处(从 9959 的 0 回升到 6):** 段末逗号 1 处——development,→development.;句号后漏空格 3 处——products.**They**、buy.**With**、things.**For**;双空格 2 处——why ** **advertising、and ** **experience。写完查找 . 和 , 确认标点后空一格、没有双空格、段末用句号。
 - **11336-1 标点 / 空格 1 处(从 10736 的 6 处降到 1):** 逗号后漏空格 1 处——Furthermore,following→Furthermore, following。写完查找 , 确认逗号后空一格。
+- 11775-1：句首小写 watching→Watching(句号后句首字母大写)。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、10736-1、11336-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、10736-1、11336-1、11775-1
 
 ## 18. 表示结果、目的、原因的连接词
 
