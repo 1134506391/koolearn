@@ -135,8 +135,9 @@
 - 11775-1：programmes base on→programmes based on(动词 base 误用为形容词,应 based)。
 - 11849-1 又错 2 处词性:① ✗ appealing **emotionals** → ✓ appealing to **emotions**(emotional 是形容词,名词「情感」是 emotion,复数 emotions;形容词不能加 s 当名词);② ✗ make people **immediate purchase** → ✓ make people purchase **immediately**(修饰动词 purchase 用副词 immediately,不用形容词 immediate)。修饰动词用副词、介词后用名词。
 - 378-1 又错 2 处词性:① ✗ lead **interest** and healthy lives → ✓ lead **interesting** and healthy lives(修饰名词 lives 用形容词 interesting,interest 是名词 / 动词);② ✗ **ease** access to sports facilities → ✓ **easy** access(修饰名词 access 用形容词 easy,ease 是名词 / 动词)。修饰名词用形容词,不能直接拿名词当形容词。
+- 389-1 比较级 2 处:① ✗ much **close** to workplace → ✓ much **closer** to their workplaces(much / far 修饰比较级,同 4559 wide→wider);② ✗ a **more easy** achievable solution → ✓ **an easier, more achievable** solution(easy 比较级是 **easier**,不加 more;achievable 以元音音素开头,冠词 a→an)。看到 much / far / a lot / even 立刻把形容词改成比较级;短词比较级直接加 -er。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1、4559-1、4856-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1、4559-1、4856-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -219,8 +220,9 @@
 - **9088-1 又错 1 处被动(8207 没犯,翻回):** ✗ `nobody enjoy being **watching**`→ ✓ `nobody enjoys being **watched**`(被动 = be / being + **过去分词**,watch→watched,不能用 watching)。圈出每个 be / being,查后面是不是过去分词。
 - **10736-1 又错 1 处被动(9959 没犯,翻回):** ✗ `money that **would spent**` → ✓ `money that **would be spent**`(被动 = would be + 过去分词,缺 be)。圈出每个情态动词 / be,查后面是不是 be + 过去分词,并确认主语是动作承受者。
 - 11775-1：entertainment deliever→entertainment is delivered;something recommemd→something recommended(被动需 be+过去分词)。
+- 389-1 过去分词作后置定语 2 处:✗ the time **spending** on traveling / on the way → ✓ the time **spent** …(time 与 spend 是被动关系 = time **which is spent** on the way,用过去分词作后置定语;同 5343-1 the time that should be spent)。写完圈出名词后的动词:名词是动作的承受者时用过去分词(-ed 或不规则形式)。
 
-出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1、4347-1、4555-1、4559-1、4856-1、5343-1、9088-1、10736-1、11775-1
+出处:11847-1、382-1、401-1、3946-1、3947-1、4546-1、4547-1、4549-1、4569-1、4630-1、4954-1、5449-1、8747-1、8768-1、10183-1、10510-1、380-1、3261-1、4347-1、4555-1、4559-1、4856-1、5343-1、9088-1、10736-1、11775-1、389-1
 
 ## 4. make 的三种用法
 
@@ -326,8 +328,9 @@
 - **9548-1 又错 2 处情态/to(9088 没犯,翻回):** ① ✗ `encourage them **behave**`→ ✓ `encourage them **to behave**`(**encourage sb to do**,漏 to);② ✗ `they can **made**`→ ✓ `they can **make**`(情态 can 后用原形 make,不是过去式 made)。圈出 encourage / allow / lead / enable 查后面有没有 to;圈出情态动词(can / may / should)查后面是不是原形。
 - **9959-1 又错 2 处情态/完成时(9548 犯了,继续):** ① ✗ `**has spark**`→ ✓ `**has sparked**`(现在完成时 has + **过去分词**,spark 是原形);② ✗ `there **would are**`→ ✓ `there **would be**`(情态动词 would 后用**原形** be,不是 are)。圈出 has / have 查后面是不是过去分词;圈出 would / can / may 查后面是不是原形。
 - **11336-1 又错 1 处情态/to(10736 没犯,翻回):** ✗ these abilities seem **have** little effect → ✓ these abilities seem **to** have little effect(**seem 后接 to do**,to 不能漏)。圈出 seem / appear / tend 等后接不定式的词,查后面有没有 to。
+- 389-1 漏 to 2 处:① ✗ allowing employees in IT … **work** from home → ✓ allowing employees … **to work** from home(**allow sb to do sth**);② ✗ cannot afford **buy** housing → ✓ cannot afford **to buy** housing(**afford to do sth**)。圈出 allow / afford / encourage / enable / expect,逐个查后面是不是 to do。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、4954-1、5145-1、8747-1、10183-1、10500-1、10510-1、11536-1、380-1、4555-1、8089-1、8207-1、9548-1、9959-1、11336-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、4954-1、5145-1、8747-1、10183-1、10500-1、10510-1、11536-1、380-1、4555-1、8089-1、8207-1、9548-1、9959-1、11336-1、389-1
 
 ## 7. 动词作主语用 doing
 
@@ -434,8 +437,9 @@
 - 11775-1：the change of lifestyle→changes in lifestyles(表「在……方面的变化」用 in,不用 of)。
 - 11849-1 介词 / 固定搭配 2 处:① ✗ appealing **emotionals** → ✓ appealing **to emotions**(appeal **to** 固定搭配,漏 to);② ✗ I disagree **the narrow view** → ✓ I disagree **with the narrow view**(disagree **with** sth,同 380-1 / 9548-1)。圈出 appeal / disagree 逐个查搭配。
 - 378-1 介词 / 固定搭配 3 处:① ✗ I totally agree **this view** → ✓ I totally agree **with this view**(agree **with** sth,同 380-1 / 9548-1 / 11849-1);② ✗ sense of belonging **for** local community → ✓ sense of belonging **to the** local community(belonging **to** 固定搭配,并加 the);③ ✗ events held **at the parks** → ✓ events held **in parks**(在公园里用 in,泛指去 the)。圈出 agree / belonging / held 逐个查介词。
+- 389-1 介词 1 处:✗ live **cheap areas** far away → ✓ live **in** cheap areas far away(live **in** + 地点,漏 in)。圈出 live / arrive / stay / work 等不及物动词,查后面有没有 in / at。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、5343-1、8207-1、9088-1、9548-1、9959-1、11336-1、11775-1、11849-1、378-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、5343-1、8207-1、9088-1、9548-1、9959-1、11336-1、11775-1、11849-1、378-1、389-1
 
 ## 9. 大作文的时态
 
@@ -541,8 +545,9 @@
 - 11775-1：family are→is、member like→enjoys、which make→makes、it weaken→weakens(主语单数,动词加 s)。
 - 11849-1 主谓一致 3 处:① It introduces new products and **help** consumers → **helps**(主语 It = advertising 单数);② advertising also **informes** the public → **informs**;③ **builts** relationship → **builds** relationship(主语 advertising 单数,动词加 s;builts 不是正确动词形式)。圈出每个动词回头找主语,单数主语动词加 s。
 - 378-1 主谓一致 2 处:① ✗ easy access to sports facilities **make** it convenient → ✓ **makes** it convenient(主语 access 是不可数单数);② ✗ which **strengthen** their sense of belonging → ✓ which **strengthens**(which 指代前面整件事,是单数)。圈出动词回头找主语:access / which 都是单数,动词加 s。
+- 389-1 主谓一致 1 处:✗ This not only saves them … but also **reduce** traffic congestion → ✓ but also **reduces** traffic congestion(主语 This 是单数,动词加 -s;not only … but also … 连接的两个谓语形式必须平行:**saves** / **reduces**)。圈出 but also 后的动词,回头找主语,并和前一个谓语比对形式。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -626,8 +631,9 @@
 - 11775-1：may not others interest→may not interest the others;what exactly→exactly what;people like to watch…alone is→the preference for watching…alone is(英语语序)。
 - 11849-1 意思写反 1 处(短语层面,同 4555-1 教训):✗ it is **not far from** the only purpose → ✓ it is **far from** the only purpose(「远非唯一目的」= far from;多一个 not 变成「离唯一目的不远」,意思相反)。另有副词位置 2 处:compaigns both are → campaigns **are both**、It also is used → **It is also** used(both / also 等焦点副词放在 be 动词之后)。写完读结尾段逐词查否定词 not。
 - 378-1 中文语序 / 句子结构 2 处:① ✗ Some people argue **when plans new town**, it is more important … → ✓ Some people argue **that when a new town is planned**, it is more important …(argue 后宾语从句长,补 **that** 防歧义;中文「规划新城镇时」无主语,when 从句要补主语,用被动 **a new town is planned**,不能写 when plans new town);② ✗ people **now can** buy things online → ✓ people **can now** buy things online(now 等中位副词放在情态动词之后、实义动词之前)。中文无主句译成英文要补主语或用被动;副词位置记「情态 / be 后,实义动词前」。
+- 389-1 中文语序 / 意思写反 2 处(含 1 处关键漏译):① ✗ **building parks and gardens** close to the city centre is a practical way to help commuters … → ✓ **building apartments on parks and gardens** …(中文是「在公园和花园上建公寓」,漏译 **apartments on** 后变成「建公园减少通勤」,论证方向与题目相反——本篇最严重错误);② ✗ they are almost **to be replaced** → ✓ they are almost **impossible to replace**(中文是「几乎不可能再恢复」;be to be replaced 意为「将被替换」,意思写反)。逐句对照中文时先圈「动作 + 对象」(谁在什么上做什么);译完回读每段首句,确认论证方向没有反。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4954-1、5449-1、8747-1、10183-1、10500-1、380-1、4555-1、9548-1、11775-1、11849-1、378-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4954-1、5449-1、8747-1、10183-1、10500-1、380-1、4555-1、9548-1、11775-1、11849-1、378-1、389-1
 
 ## 12. 关系代词不能省
 
@@ -649,7 +655,8 @@
 - **关系代词 that 不能省(11536-1):** ✗ `industries **depend on** digital service` → ✓ `industries **that** depend on digital services`。industries 后面紧跟谓语动词 depend,中间要加 **that** 作从句主语(同 4547 的 problems … need → that need);service→services 用复数。看到「名词 + 动词」紧挨、动词修饰前面名词的,就要补关系代词。
 - **which 多余造成碎片句(11849-1):** ✗ `Public service advertisements, such as anti-smoking and road safety messages, **which aim** to change people's behavior and protect their health.` → ✓ 删 **which**:`Public service advertisements, such as anti-smoking and road safety messages, **aim** to change people's behavior and protect their health.`。「名词 + such as 插入语 + which 从句」整句没有主句谓语,which 引导的只是从句;删掉 which,让 aim 作主句谓语。判断方法:遮住两个逗号之间的插入语,看主句还有没有自己的谓语动词。
 - **逗号后第二个谓语要补 which;which 从句不能再有多余主语 / 谓语(378-1):** ① ✗ `Parks provide places for a wide variety of activities, **enrich** people's lives, while …` → ✓ `… activities, **which enrich** people's lives, while …`:两个谓语 provide / enrich 共用主语却只用逗号连接,把第二个谓语改成 which 引导的定语从句;② ✗ `create a strong sense of community, **which are** shopping centres **cannot** provide` → ✓ `…, **which** shopping centres **cannot** provide`:which 已作 provide 的宾语,再加 are 造成双谓语,删多余的 **are**(connot→cannot 拼写)。判断方法:逗号 / which 后数谓语动词,一个从句只能有一个谓语。
-出处:11847-1、4547-1、4549-1、4940-1、4953-1、4954-1、11536-1、11849-1、378-1
+- 389-1 缺先行词 1 处:✗ travel as quickly as **who** live nearby → ✓ travel as quickly as **those who** live nearby(who 引导定语从句,前面必须有先行词;此处指代「那些人」补 **those** = those people who …)。as … as 比较结构后半句的主语不能只有 who。
+出处:11847-1、4547-1、4549-1、4940-1、4953-1、4954-1、11536-1、11849-1、378-1、389-1
 
 ## 13. 「随着」用 As
 
@@ -706,8 +713,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **4856-1 逗号连接 1 处(翻回又错):**This essay discuss both opinions**,**I argue→...opinions, **and** I argue——两个完整句之间不能只用逗号,要加 and / but,或用分号、句号。
 - **11336-1 又错 1 处逗号连接(10736 没犯,翻回):** ✗ they still affect everyone's life, from prices to travel, **also** help people develop thinking → 两个动词 affect / help 之间只有逗号,是逗号拼接。改法:加 **and** ✓ … from prices to travel, **and** help people develop thinking。写完扫一遍:逗号前后是不是各有一个主谓 / 动词?是的话就要加 and / but,或断开。
 - **378-1 又错 1 处逗号连接:** ✗ Parks provide places for a wide variety of activities**, enrich** people's lives → ✓ … activities**, which enrich** people's lives(两个谓语 provide / enrich 之间只有逗号;加 **which** 改成定语从句,或加 and)。写完扫一遍:逗号后是不是又出现一个没有连词的谓语动词?是的话加 which / and,或断开。
+- 389-1 逗号连接 1 处:✗ most people cannot afford to buy housing there**,** working from home is a more achievable solution → ✓ … housing there**, and** working from home is …(两个完整独立句之间只有逗号,加并列连词 **and**;或改句号 / 分号)。写完扫描每个逗号:逗号前后是否各有一套主谓?是的话加 and / but 或断开。
 
-出处:11847-1、11847-2、382-1、409-1、4547-1、5145-1、5449-1、8747-1、8768-1、10183-1、380-1、3634-1、4856-1、11336-1、378-1
+出处:11847-1、11847-2、382-1、409-1、4547-1、5145-1、5449-1、8747-1、8768-1、10183-1、380-1、3634-1、4856-1、11336-1、378-1、389-1
 
 ## 15. 冠词和单复数
 
@@ -798,6 +806,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | 11775-1 | 约 13 处(连续四十三篇) | 漏冠词 1 处:narrower outlook→a;泛指复数 12 处:change→changes、lifestyle→lifestyles(×2)、platform→platforms、service→services、explianation→explanations、relationship→relationships、opinion→opinions、interest→interests、conversation→conversations、kind→kinds、culture→cultures |
 | 11849-1 | 约 9 处(连续四十四篇) | 漏/错冠词 7 处:the wish、the fear、the only purpose、an oversimplification、a brand image、an emotional、the main aim;泛指复数 2 处:budget→budgets、relationship→relationships |
 | 378-1 | 约 10 处(连续四十五篇) | 漏/错冠词 7 处:the local community、a wide variety、in parks(第2段,去 the)、play frisbee(去 a)、in parks(第3段,去 the)、a strong sense(第3段)、a strong sense(第4段);泛指复数 3 处:place→places、friend→friends、walk a dog→their dogs |
+| 389-1 | 约 6 处(连续四十六篇) | 冠词 5 处:workplace→their workplaces、underground 前加 the、go to office→the office、both sides of view→the argument、a more easy→an easier;泛指复数 1 处:reason→reasons |
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
 **注意 experience 两个意思(409-1):** 「经验」不可数(have experience in teaching);「一次/一种体验」可数,要加 a:**a** richer experience。
@@ -806,7 +815,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。4559-1 约 3 处,连续三十三篇重犯。4856-1 约 6 处,连续三十四篇重犯。5343-1 约 5 处,连续三十五篇重犯。8089-1 约 9 处,连续三十六篇重犯。 8207-1 约 4 处,连续三十七篇重犯。 9088-1 约 8 处,连续三十八篇重犯。 9548-1 约 8 处,连续三十九篇重犯。 9959-1 约 5 处,连续四十篇重犯。 10736-1 约 7 处,连续四十一篇重犯。 11336-1 约 13 处,连续四十二篇重犯。 11775-1 约 13 处,连续四十三篇重犯。 11849-1 约 9 处,连续四十四篇重犯。 378-1 约 10 处,连续四十五篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。4559-1 约 3 处,连续三十三篇重犯。4856-1 约 6 处,连续三十四篇重犯。5343-1 约 5 处,连续三十五篇重犯。8089-1 约 9 处,连续三十六篇重犯。 8207-1 约 4 处,连续三十七篇重犯。 9088-1 约 8 处,连续三十八篇重犯。 9548-1 约 8 处,连续三十九篇重犯。 9959-1 约 5 处,连续四十篇重犯。 10736-1 约 7 处,连续四十一篇重犯。 11336-1 约 13 处,连续四十二篇重犯。 11775-1 约 13 处,连续四十三篇重犯。 11849-1 约 9 处,连续四十四篇重犯。 378-1 约 10 处,连续四十五篇重犯。 389-1 约 6 处,连续四十六篇重犯。
 
 **380-1 约 9 处仍是这篇最多的语法错误(泛指复数 + 漏冠词 + 大洲前多加 the):** newspaper → **newspapers**(约 9 处,泛指复数);the event / about event → **events**;with smartphone → with **a** smartphone(单数可数名词前加 a);in **the** Europe → in Europe(大洲 / 国家前不加 the)。**写完把每个名词圈出来:前面没 a / the / my 又可数的,要么变复数要么加冠词;大洲、国家、城市前不加 the。**
 **383-1 约 4 处:** children's brain → **brains**、in puzzle game → **games**(泛指复数);these information → **this** information(information 不可数);take actively part → take **an active** part(单数可数名词前加 an,且用形容词 active 修饰名词 part)。**每个名词前面问:泛指用复数,还是单数加冠词?不可数名词(information)不加 s、用 this 不用 these。**
@@ -831,8 +840,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - 11775-1：narrower outlook→a narrower outlook(漏冠词 a);泛指复数 12 处:change→changes、lifestyle→lifestyles、platform→platforms、service→services、explianation→explanations、relationship→relationships、opinion→opinions、interest→interests、conversation→conversations、kind→kinds、culture→cultures。
 - 11849-1 约 9 处(连续四十四篇重犯):漏 / 错冠词 7 处——wish→**the** wish、fear→**the** fear、only purpose→**the** only purpose、oversimplication→**an** oversimplification、brand image→**a** brand image、a emotional→**an** emotional、main aim→**the** main aim;泛指复数 2 处——large budget→large **budgets**、relationship→**relationships**。圈出每个名词:单数可数前加 a / an / the,泛指多个用复数。
 - 378-1 约 10 处(连续四十五篇重犯):漏 / 错冠词 7 处——belonging for local→belonging **to the** local community(漏 the 兼介词)、wide variety→**a** wide variety、**in the** parks→**in** parks(第2段,泛指去 the)、play **a** frisbee→play frisbee(运动 / 游戏名零冠词)、held **at the** parks→held **in** parks(第3段,泛指去 the)、and ∅ strong sense→and **a** strong sense(第3段)、create ∅ strong sense→create **a** strong sense(第4段);泛指复数 3 处——provide **place**→**places**、make **friend**→make **friends**、walk **a dog**→walk **their dogs**。圈出每个名词:单数可数前加 a / an / the,泛指复数用零冠词 + 复数。
+- 389-1 约 6 处(连续四十六篇重犯):冠词 / 限定词 5 处——much close to **workplace**→**their workplaces**、**underground**→**the underground**、go to **office**→go to **the office**、both sides of **view**→both sides of **the argument**、**a** more easy solution→**an** easier solution;泛指复数 1 处——two **reason**→two **reasons**。圈出每个名词:单数可数前加 a / an / the / their,two / many 后用复数。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1
 
 ## 16. 所有格 's
 
@@ -925,8 +935,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - **11336-1 标点 / 空格 1 处(从 10736 的 6 处降到 1):** 逗号后漏空格 1 处——Furthermore,following→Furthermore, following。写完查找 , 确认逗号后空一格。
 - 11775-1：句首小写 watching→Watching(句号后句首字母大写)。
 - 11849-1 标点 / 大小写 2 处:① 逗号后漏空格 1 处——messages**,**which → messages**, **which;② 分号后首字母误大写 1 处——purchase; **I**t also is → purchase; **i**t is also(分号连接两个独立分句,分号后不是句首,首字母小写,但分号后仍要空一格)。写完查找 , 和 ; 确认后面空一格、分号后不大写。
+- 389-1 标点 / 大小写 2 处(378 的 0 错纪录回退):① ✗ even if 后出现双空格(if␠␠express)→ ✓ 只保留一个空格;② ✗ work out. **because** once they are built over … → ✓ work out. **Because** once …(句号后句首字母必须大写;because 引导原因从句,也可与前句合并改用逗号)。写完查找双空格,并逐个检查 `. ` 后的首字母是否大写。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、10736-1、11336-1、11775-1、11849-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、10736-1、11336-1、11775-1、11849-1、389-1
 
 ## 18. 表示结果、目的、原因的连接词
 
