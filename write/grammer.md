@@ -137,8 +137,9 @@
 - 378-1 又错 2 处词性:① ✗ lead **interest** and healthy lives → ✓ lead **interesting** and healthy lives(修饰名词 lives 用形容词 interesting,interest 是名词 / 动词);② ✗ **ease** access to sports facilities → ✓ **easy** access(修饰名词 access 用形容词 easy,ease 是名词 / 动词)。修饰名词用形容词,不能直接拿名词当形容词。
 - 389-1 比较级 2 处:① ✗ much **close** to workplace → ✓ much **closer** to their workplaces(much / far 修饰比较级,同 4559 wide→wider);② ✗ a **more easy** achievable solution → ✓ **an easier, more achievable** solution(easy 比较级是 **easier**,不加 more;achievable 以元音音素开头,冠词 a→an)。看到 much / far / a lot / even 立刻把形容词改成比较级;短词比较级直接加 -er。
 - 402-1 又错 3 处词性:① ✗ it is **essention** → ✓ it is **essential**(It is + 形容词 + to do,essention 是名词);② ✗ are rarely **attractived** to → ✓ are rarely **attracted** to(被动用过去分词 attracted,英语没有 attractived 这个词);③ ✗ **live** condition → ✓ **living** conditions(动名词 living 作定语修饰 condition)。圈出 be / 系动词后的词和名词前的修饰词,查词性与分词形式。
+- 3617-1 又错 3 处词性 / 选词:① ✗ **globalism** → ✓ **globalisation**(globalism 是「全球主义」,「全球化」是 globalisation,同 11336-1 globalism 错误族第 2 次);② ✗ **cultrue** exchange → ✓ **cultural** exchange(修饰名词 exchange 用形容词 cultural,cultrue 是字母移位的错拼);③ ✗ **culture** barriers → ✓ **cultural** barriers(修饰名词 barriers 用形容词,不用名词 culture)。修饰名词用形容词;话题词「全球化」是 globalisation。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1、4559-1、4856-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1、402-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4630-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3261-1、4559-1、4856-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1、402-1、3617-1
 
 ## 2. 否定用前缀,不用 not + 动词
 
@@ -270,8 +271,9 @@
 | through / via + 名词 | 通过某个渠道 | continued studying **through** online courses(✗ by online courses) |
 - **4555-1 又错 1 处(4347 没犯,翻回):** ✗ `benefits of **use**` → ✓ `benefits of **using**`(of 介词后用 doing)。圈出每个介词查后面是不是 doing。
 - **8089-1 又错 1 处:** ✗ `full of **fight**` → ✓ `full of **fighting**`(介词 of 后用动名词 doing)。圈出每个介词查后面是不是 doing。
+- **3617-1 又错 1 处(of 后没用 doing):** ✗ `way of work` → ✓ `ways of working`(介词 of 后动词用 -ing;同时 way 泛指「方式」用复数 ways)。圈出每个介词查后面是不是 doing。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4569-1、4555-1、8089-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4569-1、4555-1、8089-1、3617-1
 
 ## 6. 情态动词和 to 后面用原形
 
@@ -444,8 +446,9 @@
 - 389-1 介词 1 处:✗ live **cheap areas** far away → ✓ live **in** cheap areas far away(live **in** + 地点,漏 in)。圈出 live / arrive / stay / work 等不及物动词,查后面有没有 in / at。
 - 392-1 介词 2 处:① ✗ two types **∅** historical buildings → ✓ two types **of** historical buildings(type / kind / sort **of** + 名词);② ✗ what the government spent **∅** in money, time and labour → ✓ what the government spends **on them** in money, time and labour(spend time / money **on sth**,补 on + 宾语 them 指代 buildings)。圈出 type / spend 查 of / on。
 - 402-1 介词 1 处:✗ I partly disagree **this view** → ✓ I partly disagree **with this view**(disagree **with** sth,同 9548-1 / 11849-1)。圈出 disagree 查 with。
+- 3617-1 介词 / 固定搭配 1 处:✗ the positive effects **on** multinational companies → ✓ the positive effects **of** multinational companies(「跨国公司带来的影响」是所属关系,用 of;effects on 后接「被影响的对象」)。圈出 effects 后的介词:所属用 of,「对…的影响」才用 on。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、5343-1、8207-1、9088-1、9548-1、9959-1、11336-1、11775-1、11849-1、378-1、389-1、392-1、402-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4940-1、4953-1、4954-1、5145-1、5449-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、5343-1、8207-1、9088-1、9548-1、9959-1、11336-1、11775-1、11849-1、378-1、389-1、392-1、402-1、3617-1
 
 ## 9. 大作文的时态
 
@@ -555,8 +558,9 @@
 - 378-1 主谓一致 2 处:① ✗ easy access to sports facilities **make** it convenient → ✓ **makes** it convenient(主语 access 是不可数单数);② ✗ which **strengthen** their sense of belonging → ✓ which **strengthens**(which 指代前面整件事,是单数)。圈出动词回头找主语:access / which 都是单数,动词加 s。
 - 389-1 主谓一致 1 处:✗ This not only saves them … but also **reduce** traffic congestion → ✓ but also **reduces** traffic congestion(主语 This 是单数,动词加 -s;not only … but also … 连接的两个谓语形式必须平行:**saves** / **reduces**)。圈出 but also 后的动词,回头找主语,并和前一个谓语比对形式。
 - 392-1 主谓一致 3 处:① ✗ Preserving too many old buildings **cause** several problems → ✓ **causes**(动名词短语作主语视为单数);② ✗ which **increase** the burden on the government → ✓ which **increases**(which 指代前面整件事,是单数);③ ✗ if a city **have** too many old buildings → ✓ a city **has**(单数主语)。圈出每个动词回头找主语:动名词主语 / which 指代整句 / a city 都是单数,动词加 s。
+- 3617-1 主谓一致 5 处(从 402 的 0 处大反弹,成本篇最大失分点):① ✗ low labour costs **is** → ✓ low labour costs **are**(costs 复数主语用 are);② ✗ which boosts … and **raise** → ✓ and **raises**(and 连接的并列谓语与 boosts 平行,which 指代前面整件事是单数);③ ✗ which **help** to reduce → ✓ which **helps**(which 指代整件事,单数);④ ✗ many factory workers … **has** lost → ✓ workers … **have** lost(workers 复数用 have);⑤ ✗ it **do** not benefit → ✓ it **does** not benefit(it 第三人称单数用 does)。圈出每个动词回头找主语:复数用 are / have / 原形,which 指整件事和 it 都用单数动词(-s / does)。
 
-出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1、392-1
+出处:11847-1、382-1、401-1、407-1、409-1、3946-1、4546-1、4547-1、4549-1、4550-1、4630-1、4940-1、4953-1、5145-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1、392-1、3617-1
 
 ## 11. 中文语序 → 英文语序
 
@@ -822,6 +826,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 | 389-1 | 约 6 处(连续四十六篇) | 冠词 5 处:workplace→their workplaces、underground 前加 the、go to office→the office、both sides of view→the argument、a more easy→an easier;泛指复数 1 处:reason→reasons |
 | 392-1 | 约 20 处(连续四十七篇) | 冠词 9 处:the advantages、the city's landscape、the local economy、the disadvantages、the government×2、the benefits、a heavy burden、a city's development;泛指复数 10 处:type→types、building→buildings(×7)、way→ways、planner→planners;不可数 1 处:values→value |
 | 402-1 | 约 6 处(连续四十八篇) | 泛指复数 4 处:building→buildings(×2)、condition→conditions、shortage→shortages;不可数 2 处:foods→food、quality of lives→life;本篇漏冠词 0 处 |
+| 3617-1 | 约 4 处(连续四十九篇) | 漏 / 错冠词 2 处:resulting globalism 前漏 the→the resulting globalisation、the strong reason→a strong reason(众多原因之一);泛指复数 2 处:local resource→resources、way of work→ways of working;不可数 0 处 |
 **判断方法:** 名词前面没有 a / the / my / this 等词时,问自己:这个名词可数吗?可数的话,要么用复数(泛指),要么加冠词(单数)。不可数的(efficiency、information、money、training、software、equipment、advice、production、labour、**news**)泛指时什么都不加,且后面动词用单数。
 
 **注意 experience 两个意思(409-1):** 「经验」不可数(have experience in teaching);「一次/一种体验」可数,要加 a:**a** richer experience。
@@ -830,7 +835,7 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 
 **fewer 和 less / lower 的分工(4547-1):** **fewer + 可数复数**(fewer accidents、fewer mistakes);**less + 不可数**(less time、less money);**lower + 价格 / 水平 / 比率**(lower prices、a lower rate)。
 
-> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。4559-1 约 3 处,连续三十三篇重犯。4856-1 约 6 处,连续三十四篇重犯。5343-1 约 5 处,连续三十五篇重犯。8089-1 约 9 处,连续三十六篇重犯。 8207-1 约 4 处,连续三十七篇重犯。 9088-1 约 8 处,连续三十八篇重犯。 9548-1 约 8 处,连续三十九篇重犯。 9959-1 约 5 处,连续四十篇重犯。 10736-1 约 7 处,连续四十一篇重犯。 11336-1 约 13 处,连续四十二篇重犯。 11775-1 约 13 处,连续四十三篇重犯。 11849-1 约 9 处,连续四十四篇重犯。 378-1 约 10 处,连续四十五篇重犯。 389-1 约 6 处,连续四十六篇重犯。 392-1 约 20 处,连续四十七篇重犯。 402-1 约 6 处,连续四十八篇重犯。
+> 401-1 里这一类错了 13 处,是这篇最多的语法错误;407-1 又错了约 10 处;409-1 仍然约 10 处;3946-1 约 6 处;3947-1 约 7 处;4546-1 约 7 处;4547-1 约 8 处;4549-1 约 8 处;4550-1 约 5 处;4569-1 约 5 处;4630-1 约 5 处,连续十一篇重犯;4940-1 约 10 处,连续十二篇重犯,是当前第一大问题。4953-1 约 10 处,连续十三篇重犯。4954-1 约 7 处,5145-1 约 9 处,连续十五篇重犯。5449-1 约 4 处,连续十六篇重犯。8747-1 约 10 处,连续十七篇重犯。8768-1 约 5 处,连续十八篇重犯。9084-1 约 10 处,连续十九篇重犯。9261-1 约 13 处,连续二十篇重犯。10183-1 约 9 处,连续二十一篇重犯。10500-1 约 8 处,连续二十二篇重犯。10510-1 约 5 处,连续二十三篇重犯。11536-1 约 6 处,连续二十四篇重犯。380-1 约 9 处,连续二十五篇重犯。383-1 约 4 处,连续二十六篇重犯。387-1 约 9 处,连续二十七篇重犯。3260-1 约 4 处,连续二十八篇重犯。3261-1 约 15 处,连续二十九篇重犯。3634-1 约 11 处,连续三十篇重犯。4347-1 约 4 处,连续三十一篇重犯。4555-1 约 6 处,连续三十二篇重犯。4559-1 约 3 处,连续三十三篇重犯。4856-1 约 6 处,连续三十四篇重犯。5343-1 约 5 处,连续三十五篇重犯。8089-1 约 9 处,连续三十六篇重犯。 8207-1 约 4 处,连续三十七篇重犯。 9088-1 约 8 处,连续三十八篇重犯。 9548-1 约 8 处,连续三十九篇重犯。 9959-1 约 5 处,连续四十篇重犯。 10736-1 约 7 处,连续四十一篇重犯。 11336-1 约 13 处,连续四十二篇重犯。 11775-1 约 13 处,连续四十三篇重犯。 11849-1 约 9 处,连续四十四篇重犯。 378-1 约 10 处,连续四十五篇重犯。 389-1 约 6 处,连续四十六篇重犯。 392-1 约 20 处,连续四十七篇重犯。 402-1 约 6 处,连续四十八篇重犯。 3617-1 约 4 处,连续四十九篇重犯。
 
 **380-1 约 9 处仍是这篇最多的语法错误(泛指复数 + 漏冠词 + 大洲前多加 the):** newspaper → **newspapers**(约 9 处,泛指复数);the event / about event → **events**;with smartphone → with **a** smartphone(单数可数名词前加 a);in **the** Europe → in Europe(大洲 / 国家前不加 the)。**写完把每个名词圈出来:前面没 a / the / my 又可数的,要么变复数要么加冠词;大洲、国家、城市前不加 the。**
 **383-1 约 4 处:** children's brain → **brains**、in puzzle game → **games**(泛指复数);these information → **this** information(information 不可数);take actively part → take **an active** part(单数可数名词前加 an,且用形容词 active 修饰名词 part)。**每个名词前面问:泛指用复数,还是单数加冠词?不可数名词(information)不加 s、用 this 不用 these。**
@@ -858,8 +863,9 @@ As + 完整的句子(主语 + 动词)。over 只用于时间段:over the ten-yea
 - 389-1 约 6 处(连续四十六篇重犯):冠词 / 限定词 5 处——much close to **workplace**→**their workplaces**、**underground**→**the underground**、go to **office**→go to **the office**、both sides of **view**→both sides of **the argument**、**a** more easy solution→**an** easier solution;泛指复数 1 处——two **reason**→two **reasons**。圈出每个名词:单数可数前加 a / an / the / their,two / many 后用复数。
 - 392-1 约 20 处(连续四十七篇重犯):冠词 9 处——advantages 前漏 the、city's landscape 前漏 the、local economy 前漏 the、disadvantages 前漏 the、government 前漏 the(×2:financial burden 处与结尾)、benefits 前漏 the、heavy burden 前漏 a、city's development 前漏 a;泛指复数 10 处——which type→types、historical building→buildings(×7:type of / protecting / two types / first type / second type / these / old)、other way→ways、planner→planners;不可数 1 处——historical values→historical value。圈出每个名词:单数可数前加 a / an / the,泛指一类用复数;抽象「价值」value 不可数。
 - 402-1 约 6 处(连续四十八篇重犯):泛指复数 4 处——old building→buildings(第1段)、funding old building→buildings(第2段)、live condition→living conditions、housing shortage→shortages;不可数 2 处——foods→food、quality of lives→quality of life;本篇漏冠词 0 处(392 的 9 处明显翻掉 ✓)。圈出每个名词:泛指一类用复数,抽象 / 统称不可数名词不加 s。
+- 3617-1 约 4 处(连续四十九篇重犯):漏 / 错冠词 2 处——**∅** resulting globalism→**the** resulting globalisation(特指由此带来的全球化,加 the)、**the** strong reason→**a** strong reason(「重要原因之一」是 a,不用 the);泛指复数 2 处——local **resource**→**resources**(泛指当地资源用复数)、**way** of work→**ways** of working(泛指工作方式用复数,兼 of 后 doing);不可数 0 处。圈出每个名词:特指加 the、「一个」用 a、泛指一类用复数。
 
-出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1、392-1、402-1
+出处:11847-1、11847-2、382-1、401-1、407-1、409-1、3946-1、3947-1、4546-1、4547-1、4549-1、4550-1、4569-1、4630-1、4940-1、4953-1、4954-1、5145-1、5449-1、8747-1、8768-1、9084-1、9261-1、10183-1、10500-1、10510-1、11536-1、380-1、383-1、387-1、3260-1、3261-1、3634-1、4347-1、4555-1、4559-1、4856-1、5343-1、8089-1、8207-1、9088-1、9548-1、9959-1、10736-1、11336-1、11775-1、11849-1、378-1、389-1、392-1、402-1、3617-1
 
 ## 16. 所有格 's
 
